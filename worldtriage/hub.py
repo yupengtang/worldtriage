@@ -36,7 +36,12 @@ def load_world(path, device="cpu"):
     arch = model_cfg.pop("arch", "event")
     model_class = SyncBaseline if arch == "sync" else PaddingSafeWorld
     world = model_class(Config(**model_cfg)).to(device).eval()
-    world.load_state_dict(checkpoint["model"])
+    if arch == "sync":
+        # Receiver checkpoints have no trained diagnostic iv_head; load them as the paper's evaluator does.
+        from worldtriage.protocol.cross_encoder import load_target_checkpoint
+        load_target_checkpoint(world, checkpoint["model"])
+    else:
+        world.load_state_dict(checkpoint["model"])
     return world
 
 

@@ -1,11 +1,13 @@
 """The checkpoint loader rebuilds models from the released file layout (CPU, no network)."""
 import json
 
+import pytest
 import torch
 
 from worldtriage.eval.typed_repair import BinaryRepairRouter, WindowConflictRouter
-from worldtriage.hub import load_pretrained
+from worldtriage.hub import load_pretrained, load_world
 from worldtriage.models.core import Config, EventWorldModel
+from worldtriage.models.sync_baseline import SyncBaseline
 
 
 def test_load_pretrained_from_local_folder(tmp_path):
@@ -27,3 +29,17 @@ def test_load_pretrained_from_local_folder(tmp_path):
         assert torch.equal(loaded_world.state_dict()[name], tensor)
     assert not loaded_world.training and not loaded_noise.training and not loaded_conflict.training
     assert policy["noise_threshold"] == 0.7
+
+
+def test_load_world_receiver_without_diagnostic_head(tmp_path):
+    torch.manual_seed(0)
+    model_cfg = dict(D=8, H=12, Z=4, tdim=8, horizons=[1], stochastic=True)
+    receiver = SyncBaseline(Config(**model_cfg))
+    state = {k: v for k, v in receiver.state_dict().items() if not k.startswith("iv_head.")}
+    torch.save({"model": state, "cfg": {"model": dict(model_cfg, arch="sync")}}, tmp_path / "world_s0.pt")
+    loaded = load_world(tmp_path / "world_s0.pt")
+    assert isinstance(loaded, SyncBaseline) and not loaded.training
+    for name, tensor in state.items():
+        assert torch.equal(loaded.state_dict()[name], tensor)
+    with pytest.raises(RuntimeError):
+        loaded.iv_head(torch.zeros(1, 20))
