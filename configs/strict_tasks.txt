@@ -1,0 +1,37 @@
+ops_s0 --seed 0 --families clean,delay,stale,noise,conflict,joint --operators identity,typed,delete,soft_gate,neighbors_all,last_all
+ops_s1 --seed 1 --families clean,delay,stale,noise,conflict,joint --operators identity,typed,delete,soft_gate,neighbors_all,last_all
+ops_s2 --seed 2 --families clean,delay,stale,noise,conflict,joint --operators identity,typed,delete,soft_gate,neighbors_all,last_all
+ood1_s0 --seed 0 --families noise_laplace,noise_student,noise_impulse,joint_overlap,noise_quantize,noise_block --operators identity,typed,noise_neighbor_conflict_delete
+ood1_s1 --seed 1 --families noise_laplace,noise_student,noise_impulse,joint_overlap,noise_quantize,noise_block --operators identity,typed,noise_neighbor_conflict_delete
+ood1_s2 --seed 2 --families noise_laplace,noise_student,noise_impulse,joint_overlap,noise_quantize,noise_block --operators identity,typed,noise_neighbor_conflict_delete
+ood2_s0 --seed 0 --families conflict_interval,conflict_disjoint,conflict_prefix,conflict_coherent,conflict_gradual --operators identity,typed,noise_neighbor_conflict_delete
+ood2_s1 --seed 1 --families conflict_interval,conflict_disjoint,conflict_prefix,conflict_coherent,conflict_gradual --operators identity,typed,noise_neighbor_conflict_delete
+ood2_s2 --seed 2 --families conflict_interval,conflict_disjoint,conflict_prefix,conflict_coherent,conflict_gradual --operators identity,typed,noise_neighbor_conflict_delete
+sev1_s0 --seed 0 --severity 1 --families conflict --operators identity,typed,noise_neighbor_conflict_delete
+sev1_s1 --seed 1 --severity 1 --families conflict --operators identity,typed,noise_neighbor_conflict_delete
+sev1_s2 --seed 2 --severity 1 --families conflict --operators identity,typed,noise_neighbor_conflict_delete
+sev2_s0 --seed 0 --severity 2 --families conflict --operators identity,typed,noise_neighbor_conflict_delete
+sev2_s1 --seed 1 --severity 2 --families conflict --operators identity,typed,noise_neighbor_conflict_delete
+sev2_s2 --seed 2 --severity 2 --families conflict --operators identity,typed,noise_neighbor_conflict_delete
+avecoh_s0 --seed 0 --dataset ave --families conflict_coherent --operators identity,typed,noise_neighbor_conflict_delete
+avecoh_s1 --seed 1 --dataset ave --families conflict_coherent --operators identity,typed,noise_neighbor_conflict_delete
+avecoh_s2 --seed 2 --dataset ave --families conflict_coherent --operators identity,typed,noise_neighbor_conflict_delete
+meanprop_s0 --seed 0 --world CK/epic_meanprop/world_s0.pt --noise-router CK/epic_meanprop/noise_router_s0.pt --conflict-router CK/epic_meanprop/conflict_router_s0.pt --policy CK/epic_meanprop/policy_s0.json --families clean,delay,stale,noise,conflict,joint --operators identity,typed
+meanprop_s1 --seed 1 --world CK/epic_meanprop/world_s1.pt --noise-router CK/epic_meanprop/noise_router_s1.pt --conflict-router CK/epic_meanprop/conflict_router_s1.pt --policy CK/epic_meanprop/policy_s1.json --families clean,delay,stale,noise,conflict,joint --operators identity,typed
+meanprop_s2 --seed 2 --world CK/epic_meanprop/world_s2.pt --noise-router CK/epic_meanprop/noise_router_s2.pt --conflict-router CK/epic_meanprop/conflict_router_s2.pt --policy CK/epic_meanprop/policy_s2.json --families clean,delay,stale,noise,conflict,joint --operators identity,typed
+cleantrain_s0 --seed 0 --world CK/epic_clean_only/world_s0.pt --families clean,delay,stale,noise,conflict --operators identity,typed
+cleantrain_s1 --seed 1 --world CK/epic_clean_only/world_s1.pt --families clean,delay,stale,noise,conflict --operators identity,typed
+cleantrain_s2 --seed 2 --world CK/epic_clean_only/world_s2.pt --families clean,delay,stale,noise,conflict --operators identity,typed
+oracle_s0 --seed 0 --oracle --families delay,stale,noise,conflict --operators identity,typed,clean_restore,label_delete
+oracle_s1 --seed 1 --oracle --families delay,stale,noise,conflict --operators identity,typed,clean_restore,label_delete
+oracle_s2 --seed 2 --oracle --families delay,stale,noise,conflict --operators identity,typed,clean_restore,label_delete
+pointwise_s0 --seed 0 --routing pointwise --conflict-router CK/epic/noise_router_s0.pt --policy CK/controls/pointwise_policy_s0.json --families noise,conflict --operators identity,typed
+structured_s0 --seed 0 --routing structured --conflict-router CK/epic/noise_router_s0.pt --policy CK/controls/structured_policy_s0.json --families noise,conflict --operators identity,typed
+sequence_s0 --seed 0 --routing sequence --conflict-router CK/controls/sequence_router_s0.pt --policy CK/controls/sequence_policy_s0.json --families noise,conflict --operators identity,typed
+payload_s0 --seed 0 --routing payload --conflict-router CK/controls/payload_router_s0.pt --policy CK/controls/payload_policy_s0.json --families noise,conflict --operators identity,typed
+changepoint_s0 --seed 0 --routing changepoint --policy CK/controls/changepoint_policy_s0.json --families conflict,conflict_coherent --operators identity,typed
+changepoint_s1 --seed 1 --routing changepoint --policy CK/controls/changepoint_policy_s1.json --families conflict,conflict_coherent --operators identity,typed
+changepoint_s2 --seed 2 --routing changepoint --policy CK/controls/changepoint_policy_s2.json --families conflict,conflict_coherent --operators identity,typed
+lambda_s0 --seed 0 --policy CK/controls/lambda_policy_s0.json --families clean,delay,stale,noise,conflict --operators identity,typed
+lambda_s1 --seed 1 --policy CK/controls/lambda_policy_s1.json --families clean,delay,stale,noise,conflict --operators identity,typed
+lambda_s2 --seed 2 --policy CK/controls/lambda_policy_s2.json --families clean,delay,stale,noise,conflict --operators identity,typed

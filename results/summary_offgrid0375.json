@@ -1,0 +1,3977 @@
+{
+  "generated_utc": "2026-10-25T08:03:47.131363+00:00",
+  "summarizer_sha256": "a698c74c3c7c130aea88c871e12815963aa0f28dff50b604cf43e186395d7b8c",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 0,
+  "validation": {
+    "all_requested_runs_complete": true,
+    "files": [
+      {
+        "source": "results/raw/offgrid_s0_f0.375.json",
+        "source_sha256": "65dee6f45bb44569513117f3365d4dcb02b01893f72863a64b301f399a30b070",
+        "complete_requested_families": [
+          "conflict"
+        ],
+        "operators": [
+          "identity",
+          "typed",
+          "noise_neighbor_conflict_delete"
+        ],
+        "windows_per_family": 288,
+        "checked_route_batches": 12,
+        "checkpoint_bytes_verified": true,
+        "gallery_protocol": "source_video_disjoint_development_negatives",
+        "inference_protocol": "padding_safe_event_filter",
+        "corrected_protocol_verified": true,
+        "experiment_kind": "offgrid_suffix_control",
+        "examples_hash_limit": "Batch hashes were recorded at runtime; raw batches are not re-materialized here.",
+        "route_hashes_reconstructed": true
+      },
+      {
+        "source": "results/raw/offgrid_s1_f0.375.json",
+        "source_sha256": "a4da702996a7ef4b2c598ec95d10000b86943186d2e516097308a760af03edc5",
+        "complete_requested_families": [
+          "conflict"
+        ],
+        "operators": [
+          "identity",
+          "typed",
+          "noise_neighbor_conflict_delete"
+        ],
+        "windows_per_family": 288,
+        "checked_route_batches": 12,
+        "checkpoint_bytes_verified": true,
+        "gallery_protocol": "source_video_disjoint_development_negatives",
+        "inference_protocol": "padding_safe_event_filter",
+        "corrected_protocol_verified": true,
+        "experiment_kind": "offgrid_suffix_control",
+        "examples_hash_limit": "Batch hashes were recorded at runtime; raw batches are not re-materialized here.",
+        "route_hashes_reconstructed": true
+      },
+      {
+        "source": "results/raw/offgrid_s2_f0.375.json",
+        "source_sha256": "53e503d796ddb50dee70a2fb05ff957256fa58608624d0a1da490fa0e7722084",
+        "complete_requested_families": [
+          "conflict"
+        ],
+        "operators": [
+          "identity",
+          "typed",
+          "noise_neighbor_conflict_delete"
+        ],
+        "windows_per_family": 288,
+        "checked_route_batches": 12,
+        "checkpoint_bytes_verified": true,
+        "gallery_protocol": "source_video_disjoint_development_negatives",
+        "inference_protocol": "padding_safe_event_filter",
+        "corrected_protocol_verified": true,
+        "experiment_kind": "offgrid_suffix_control",
+        "examples_hash_limit": "Batch hashes were recorded at runtime; raw batches are not re-materialized here.",
+        "route_hashes_reconstructed": true
+      }
+    ]
+  },
+  "groups": {
+    "offgrid_suffix_control:epic:causal:fraction=0.375": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "experiment_kind": "offgrid_suffix_control",
+      "offgrid_suffix_fraction": 0.375,
+      "gallery_protocol": "source_video_disjoint_development_negatives",
+      "inference_protocol": "padding_safe_event_filter",
+      "gallery_scope": "Source-video-disjoint development negatives; see per-file gallery audit.",
+      "family_seed_aggregates": {
+        "conflict": {
+          "absolute.identity.audio_cosine": {
+            "seed_mean": 0.6508283717040387,
+            "seed_sd": 0.0009171508283268159,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.6506797189617323,
+                0.6324117626786093,
+                0.6695591220785467
+              ],
+              "1": [
+                0.6499946273656355,
+                0.6315033182043257,
+                0.668972430971583
+              ],
+              "2": [
+                0.6518107687847482,
+                0.6338012338182004,
+                0.6706065917665607
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.audio_r1": {
+            "seed_mean": 0.4984447337962963,
+            "seed_sd": 0.009126416687386705,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.5081380208333334,
+                0.43172868816254417,
+                0.5863461115169907
+              ],
+              "1": [
+                0.4971788194444444,
+                0.4205383512449789,
+                0.5722459315635309
+              ],
+              "2": [
+                0.4900173611111111,
+                0.41300316837298867,
+                0.5680689862333008
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.risk": {
+            "seed_mean": 6.115967508095006,
+            "seed_sd": 0.2920797573984093,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                6.058907032426861,
+                5.402038429316219,
+                6.723695072236998
+              ],
+              "1": [
+                5.856628572050896,
+                5.247720536376271,
+                6.480958329610619
+              ],
+              "2": [
+                6.4323669198072615,
+                5.795034995298892,
+                7.103177603312901
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.sounds_bce": {
+            "seed_mean": 0.31510409447192045,
+            "seed_sd": 0.00433193295038034,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.31611861583466333,
+                0.2966932607594669,
+                0.3362890801794331
+              ],
+              "1": [
+                0.310354935289878,
+                0.2893235807755931,
+                0.33176292251300765
+              ],
+              "2": [
+                0.31883873229121995,
+                0.2997742967342935,
+                0.3383516840989258
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.sounds_brier": {
+            "seed_mean": 0.09180230450281805,
+            "seed_sd": 0.0021423058610364394,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.09314529637857857,
+                0.08812871212296786,
+                0.09810938894766007
+              ],
+              "1": [
+                0.08933171045242085,
+                0.08443498393637942,
+                0.09421509659509279
+              ],
+              "2": [
+                0.09292990667745471,
+                0.08792951683063817,
+                0.09807502117222
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.verbs_bce": {
+            "seed_mean": 0.08427130826587219,
+            "seed_sd": 0.002378618080251198,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.08699398474871284,
+                0.08170662888181614,
+                0.09222542559998095
+              ],
+              "1": [
+                0.08259676314547607,
+                0.07714170678700462,
+                0.08790285611335033
+              ],
+              "2": [
+                0.08322317690342768,
+                0.07802984010829281,
+                0.08848063692260458
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.verbs_brier": {
+            "seed_mean": 0.026345727968199992,
+            "seed_sd": 0.0007999598965932256,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.027250138505931117,
+                0.02552845513090765,
+                0.028910623285860908
+              ],
+              "1": [
+                0.025730835820367146,
+                0.02394030078498539,
+                0.0274773806303928
+              ],
+              "2": [
+                0.026056209578301705,
+                0.02433573132676359,
+                0.027771306756404514
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.video_cosine": {
+            "seed_mean": 0.8988720951946797,
+            "seed_sd": 0.0007371352210097411,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.898215406263868,
+                0.8910767884003546,
+                0.9053791841253133
+              ],
+              "1": [
+                0.8987314641061757,
+                0.8918058787246474,
+                0.9056806279485728
+              ],
+              "2": [
+                0.8996694152139955,
+                0.8930108536282073,
+                0.9063481240738713
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.identity.video_r1": {
+            "seed_mean": 0.7733892736594296,
+            "seed_sd": 0.03162330261941112,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.7651909711227441,
+                0.6826111843849493,
+                0.8400636781588285
+              ],
+              "1": [
+                0.8083043971693971,
+                0.7420915660233054,
+                0.8669262960969958
+              ],
+              "2": [
+                0.7466724526861476,
+                0.6733144302518311,
+                0.8146804754011273
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.audio_cosine": {
+            "seed_mean": 0.6686885859887332,
+            "seed_sd": 0.008408372755227217,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.6746692440162102,
+                0.6565652691364732,
+                0.6927564746079271
+              ],
+              "1": [
+                0.6590744718365992,
+                0.6382805854560468,
+                0.6799078623841508
+              ],
+              "2": [
+                0.67232204211339,
+                0.6540724450836928,
+                0.6903715163583963
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.audio_r1": {
+            "seed_mean": 0.5532769097222223,
+            "seed_sd": 0.01614129698911426,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.5590277777777778,
+                0.48040382412576366,
+                0.6377070237296539
+              ],
+              "1": [
+                0.5350477430555556,
+                0.45657260728668514,
+                0.6120537672305765
+              ],
+              "2": [
+                0.5657552083333334,
+                0.4844284539473684,
+                0.6451757777174896
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.risk": {
+            "seed_mean": 5.66873015973855,
+            "seed_sd": 0.19279585985393727,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                5.727938883420494,
+                5.089295331951925,
+                6.3772137216553855
+              ],
+              "1": [
+                5.453273736147417,
+                4.886195730394159,
+                6.050113721208184
+              ],
+              "2": [
+                5.8249778596477375,
+                5.162486098811008,
+                6.516263505486859
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.sounds_bce": {
+            "seed_mean": 0.31656586477119064,
+            "seed_sd": 0.004053221618322332,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.32040118599413997,
+                0.3006454198501673,
+                0.34106303296288615
+              ],
+              "1": [
+                0.3123252020450309,
+                0.29136989513776296,
+                0.3336338113345479
+              ],
+              "2": [
+                0.316971206274401,
+                0.2971046995890668,
+                0.3377433111013774
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.sounds_brier": {
+            "seed_mean": 0.09134085384451923,
+            "seed_sd": 0.0019397197428216132,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.093110978228247,
+                0.08826154876283492,
+                0.09793379661782066
+              ],
+              "1": [
+                0.08926730209431197,
+                0.08449413671904998,
+                0.09405815655019127
+              ],
+              "2": [
+                0.0916442812109987,
+                0.08654786901297676,
+                0.0967801014662456
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.verbs_bce": {
+            "seed_mean": 0.08590431074844673,
+            "seed_sd": 0.0030424175125877985,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0894150946664417,
+                0.0845521353189384,
+                0.09417741814842098
+              ],
+              "1": [
+                0.08403891182711555,
+                0.07874835767841615,
+                0.08930531710514501
+              ],
+              "2": [
+                0.08425892575178295,
+                0.07925064888836139,
+                0.08936082818970824
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.verbs_brier": {
+            "seed_mean": 0.02688502272320437,
+            "seed_sd": 0.0010665328153092947,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.028115974440071214,
+                0.026563577654706377,
+                0.029619976372016233
+              ],
+              "1": [
+                0.026236979255271662,
+                0.024496963157649397,
+                0.02790688120761236
+              ],
+              "2": [
+                0.026302114474270236,
+                0.024666981040379315,
+                0.027944585222368996
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.video_cosine": {
+            "seed_mean": 0.9039745063564624,
+            "seed_sd": 0.007579331907054567,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.8952230897242165,
+                0.8715948141694502,
+                0.9107931544003872
+              ],
+              "1": [
+                0.9082740414887667,
+                0.9014847159355236,
+                0.9147698252994644
+              ],
+              "2": [
+                0.908426387856404,
+                0.8984006824986486,
+                0.9163833879734129
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.noise_neighbor_conflict_delete.video_r1": {
+            "seed_mean": 0.7828896601158366,
+            "seed_sd": 0.03555448260713006,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.7773437491074825,
+                0.6968727155064843,
+                0.8508162870586031
+              ],
+              "1": [
+                0.8208912032552891,
+                0.7600563053038527,
+                0.8766685534069149
+              ],
+              "2": [
+                0.7504340279847383,
+                0.669035674408888,
+                0.8246309613023778
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.audio_cosine": {
+            "seed_mean": 0.6840992348130653,
+            "seed_sd": 0.006739048591779519,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.6892523918714788,
+                0.6717384953865073,
+                0.7066834911940408
+              ],
+              "1": [
+                0.676473051826987,
+                0.6578880751255446,
+                0.6946847593438419
+              ],
+              "2": [
+                0.6865722607407305,
+                0.6700166089944513,
+                0.7030598511165859
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.audio_r1": {
+            "seed_mean": 0.5351200810185186,
+            "seed_sd": 0.01152695849944566,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.5417751736111112,
+                0.46209456189390646,
+                0.6214398588162032
+              ],
+              "1": [
+                0.5218098958333334,
+                0.4455680011243174,
+                0.5940647043213259
+              ],
+              "2": [
+                0.5417751736111112,
+                0.4623952487244898,
+                0.6181926736531477
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.risk": {
+            "seed_mean": 5.8033487937861565,
+            "seed_sd": 0.22458571291354662,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                5.751047116704285,
+                5.113945199579985,
+                6.4019353991085275
+              ],
+              "1": [
+                5.6095288538684445,
+                5.029908839621954,
+                6.221689937187357
+              ],
+              "2": [
+                6.049470410785741,
+                5.4048297796923395,
+                6.736126713595028
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.sounds_bce": {
+            "seed_mean": 0.30797136983299556,
+            "seed_sd": 0.0015170161539698635,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.30905431589215165,
+                0.2895272812820984,
+                0.32977256277846423
+              ],
+              "1": [
+                0.3062375214908065,
+                0.28514015269399595,
+                0.32778663553991155
+              ],
+              "2": [
+                0.3086222721160286,
+                0.28956444537346926,
+                0.328890539728257
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.sounds_brier": {
+            "seed_mean": 0.08834967397787195,
+            "seed_sd": 0.0013476774020909636,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.08930188873718078,
+                0.08452755984881787,
+                0.09403564177407112
+              ],
+              "1": [
+                0.08680763992662024,
+                0.08200827189349233,
+                0.09157599984729736
+              ],
+              "2": [
+                0.0889394932698148,
+                0.0839768700876442,
+                0.09400035764138888
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.verbs_bce": {
+            "seed_mean": 0.0810291471102068,
+            "seed_sd": 0.0023159529508968045,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.08359692175225872,
+                0.07834174751999849,
+                0.08880805258482297
+              ],
+              "1": [
+                0.08039220500439923,
+                0.07539582286770767,
+                0.0853232540433533
+              ],
+              "2": [
+                0.07909831457396245,
+                0.07404340134807384,
+                0.08418700887275929
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.verbs_brier": {
+            "seed_mean": 0.025240852766459015,
+            "seed_sd": 0.0008486260621506157,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.026177791671620473,
+                0.024456804760537684,
+                0.02785925394661501
+              ],
+              "1": [
+                0.025020929706645094,
+                0.023377743541874708,
+                0.02660070225694786
+              ],
+              "2": [
+                0.024523836921111472,
+                0.02289384623866576,
+                0.026147981024392936
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.video_cosine": {
+            "seed_mean": 0.9120770486554614,
+            "seed_sd": 0.003771302598079396,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.9079727054470115,
+                0.9007201423727237,
+                0.9150748586206301
+              ],
+              "1": [
+                0.9128688637995057,
+                0.9065802116534858,
+                0.9190113979681293
+              ],
+              "2": [
+                0.9153895767198669,
+                0.9102796009549132,
+                0.9205863061878397
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "absolute.typed.video_r1": {
+            "seed_mean": 0.783130786204883,
+            "seed_sd": 0.033225417883396405,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.7802372676734295,
+                0.6962224771556091,
+                0.8554966902700224
+              ],
+              "1": [
+                0.8177083326089714,
+                0.7590127048461075,
+                0.8710811515826861
+              ],
+              "2": [
+                0.7514467583322484,
+                0.6709510700447987,
+                0.8235380240587609
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_last_top1_hit_rate.absolute.identity": {
+            "seed_mean": 0.37720959595959597,
+            "seed_sd": 0.012619355749773166,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.3721590909090909,
+                0.2901213862189025,
+                0.4551174164346475
+              ],
+              "1": [
+                0.3915719696969697,
+                0.30486413393086886,
+                0.4747026649400218
+              ],
+              "2": [
+                0.3678977272727273,
+                0.28125,
+                0.4552624148713913
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_last_top1_hit_rate.absolute.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.4021464646464646,
+            "seed_sd": 0.01736039369500259,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.3821022727272727,
+                0.29636999470668823,
+                0.4665191549003322
+              ],
+              "1": [
+                0.41240530303030304,
+                0.32384011125787443,
+                0.4955637192400865
+              ],
+              "2": [
+                0.4119318181818182,
+                0.3254714797344514,
+                0.49807041213291214
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_last_top1_hit_rate.absolute.typed": {
+            "seed_mean": 0.39535984848484845,
+            "seed_sd": 0.01804840772021394,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.37452651515151514,
+                0.2923151750972763,
+                0.45650232919254663
+              ],
+              "1": [
+                0.4053030303030303,
+                0.31770638992537314,
+                0.4890267175572519
+              ],
+              "2": [
+                0.40625,
+                0.3221306385629258,
+                0.48846171586715864
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_last_top1_hit_rate.gain_over_identity.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.024936868686868674,
+            "seed_sd": 0.017411972101385943,
+            "n_seeds": 3,
+            "positive_lower_bounds": 1,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.009943181818181823,
+                -0.016666666666666663,
+                0.03808639129298327
+              ],
+              "1": [
+                0.020833333333333315,
+                -0.0036104353058128463,
+                0.046175373134328346
+              ],
+              "2": [
+                0.044034090909090884,
+                0.0060397776375533336,
+                0.08244680851063829
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_last_top1_hit_rate.gain_over_identity.typed": {
+            "seed_mean": 0.018150252525252503,
+            "seed_sd": 0.018394952379208913,
+            "n_seeds": 3,
+            "positive_lower_bounds": 1,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.002367424242424254,
+                -0.02596200980392164,
+                0.030888168518871936
+              ],
+              "1": [
+                0.013731060606060552,
+                -0.012553241925288252,
+                0.040865613117870736
+              ],
+              "2": [
+                0.03835227272727271,
+                0.002570467053398864,
+                0.07716093223905725
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_last_top1_hit_rate.typed_minus_control.noise_neighbor_conflict_delete": {
+            "seed_mean": -0.00678661616161617,
+            "seed_sd": 0.0009856373103532884,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.007575757575757569,
+                -0.026163365199007308,
+                0.010339274569823748
+              ],
+              "1": [
+                -0.007102272727272763,
+                -0.025398406374502025,
+                0.011691350044964055
+              ],
+              "2": [
+                -0.005681818181818177,
+                -0.03314393939393934,
+                0.021966527196652656
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_top1_hit_rate.absolute.identity": {
+            "seed_mean": 0.3867958378184428,
+            "seed_sd": 0.00936217579701408,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.379978471474704,
+                0.28837916214077863,
+                0.4699963573274049
+              ],
+              "1": [
+                0.39747039827771796,
+                0.3052750201630043,
+                0.48671835363909144
+              ],
+              "2": [
+                0.38293864370290637,
+                0.2891923156531849,
+                0.4767137611173117
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_top1_hit_rate.absolute.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.4179673484033011,
+            "seed_sd": 0.01391136062868634,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.4019106566200215,
+                0.30974477958236657,
+                0.4920362762433971
+              ],
+              "1": [
+                0.4263993541442411,
+                0.33266946633587197,
+                0.514541165781381
+              ],
+              "2": [
+                0.4255920344456405,
+                0.3308127428184601,
+                0.5180346619340448
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_top1_hit_rate.absolute.typed": {
+            "seed_mean": 0.4038392536777897,
+            "seed_sd": 0.013911360628686338,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.3877825618945102,
+                0.2974385051773518,
+                0.47598673586118456
+              ],
+              "1": [
+                0.4114639397201292,
+                0.31827815563360723,
+                0.5007779116555268
+              ],
+              "2": [
+                0.41227125941872983,
+                0.31846223757499875,
+                0.5028978635627999
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_top1_hit_rate.gain_over_identity.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.03117151058485827,
+            "seed_sd": 0.010541056830372719,
+            "n_seeds": 3,
+            "positive_lower_bounds": 2,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.02193218514531753,
+                -0.0035899280575539334,
+                0.05169564582115717
+              ],
+              "1": [
+                0.028928955866523165,
+                0.010251588065474953,
+                0.050661463610266765
+              ],
+              "2": [
+                0.04265339074273411,
+                0.013726969036171127,
+                0.07380209408324737
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_top1_hit_rate.gain_over_identity.typed": {
+            "seed_mean": 0.01704341585934697,
+            "seed_sd": 0.011083575723773572,
+            "n_seeds": 3,
+            "positive_lower_bounds": 1,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.007804090419806231,
+                -0.016468761404507405,
+                0.03353367370542944
+              ],
+              "1": [
+                0.013993541442411217,
+                -0.0058938790351395565,
+                0.036369632104350576
+              ],
+              "2": [
+                0.029332615715823462,
+                0.0002690993321527391,
+                0.06284950095706865
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.sounds_top1_hit_rate.typed_minus_control.noise_neighbor_conflict_delete": {
+            "seed_mean": -0.014128094725511298,
+            "seed_sd": 0.0008073196986006503,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.014128094725511298,
+                -0.03087434151039821,
+                0.0019006762690185613
+              ],
+              "1": [
+                -0.014935414424111948,
+                -0.031036930032210367,
+                -0.0004222030345077399
+              ],
+              "2": [
+                -0.013320775026910647,
+                -0.0339880813685894,
+                0.005925523455641025
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_last_top1_hit_rate.absolute.identity": {
+            "seed_mean": 0.3417449139280125,
+            "seed_sd": 0.02507272295776545,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.3562206572769953,
+                0.2880428521338409,
+                0.4225611105115476
+              ],
+              "1": [
+                0.31279342723004694,
+                0.25,
+                0.37501376651982365
+              ],
+              "2": [
+                0.3562206572769953,
+                0.290440719198127,
+                0.42317073170731706
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_last_top1_hit_rate.absolute.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.3476134585289515,
+            "seed_sd": 0.006852222178457352,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.3415492957746479,
+                0.27347708288648986,
+                0.4076841560919146
+              ],
+              "1": [
+                0.34624413145539906,
+                0.2783816425120773,
+                0.41459379483500713
+              ],
+              "2": [
+                0.3550469483568075,
+                0.2861097756410257,
+                0.4241745345674026
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_last_top1_hit_rate.absolute.typed": {
+            "seed_mean": 0.34937402190923317,
+            "seed_sd": 0.021811204796191485,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.35563380281690143,
+                0.28497310337805737,
+                0.42456172289925476
+              ],
+              "1": [
+                0.32511737089201875,
+                0.2594136120769246,
+                0.3919085421808746
+              ],
+              "2": [
+                0.3673708920187793,
+                0.2937473060344828,
+                0.4400453931572629
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_last_top1_hit_rate.gain_over_identity.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.005868544600938959,
+            "seed_sd": 0.02482193190440917,
+            "n_seeds": 3,
+            "positive_lower_bounds": 1,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.014671361502347435,
+                -0.046591939472444686,
+                0.017299321771978026
+              ],
+              "1": [
+                0.033450704225352124,
+                0.001735712920489291,
+                0.06514938214662234
+              ],
+              "2": [
+                -0.0011737089201878104,
+                -0.03353691532045188,
+                0.03125356735159818
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_last_top1_hit_rate.gain_over_identity.typed": {
+            "seed_mean": 0.007629107981220647,
+            "seed_sd": 0.007139392641195068,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.0005868544600938774,
+                -0.032222587719298236,
+                0.03205170157068067
+              ],
+              "1": [
+                0.012323943661971815,
+                -0.019832432827102817,
+                0.04433760683760685
+              ],
+              "2": [
+                0.011150234741784004,
+                -0.019036102069153876,
+                0.041312719714452065
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_last_top1_hit_rate.typed_minus_control.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.0017605633802816878,
+            "seed_sd": 0.019840541671803973,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.014084507042253558,
+                -0.01025664251207726,
+                0.03941509774337442
+              ],
+              "1": [
+                -0.02112676056338031,
+                -0.046116504854368856,
+                0.003379146191646147
+              ],
+              "2": [
+                0.012323943661971815,
+                -0.010469131255467006,
+                0.03502161679576875
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_top1_hit_rate.absolute.identity": {
+            "seed_mean": 0.2786847014925373,
+            "seed_sd": 0.014660665714087437,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.285214552238806,
+                0.225564452632905,
+                0.34353659413673826
+              ],
+              "1": [
+                0.2618936567164179,
+                0.20415860708285435,
+                0.3193416917775122
+              ],
+              "2": [
+                0.2889458955223881,
+                0.23327112455538873,
+                0.3434247178457809
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_top1_hit_rate.absolute.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.2794620646766169,
+            "seed_sd": 0.01133005174064124,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.28777985074626866,
+                0.22524717775515868,
+                0.3494853932584269
+              ],
+              "1": [
+                0.26655783582089554,
+                0.2131937183143219,
+                0.32008943496031406
+              ],
+              "2": [
+                0.28404850746268656,
+                0.23022500098771287,
+                0.3355266159239339
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_top1_hit_rate.absolute.typed": {
+            "seed_mean": 0.2746424129353234,
+            "seed_sd": 0.01701200319128768,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.2889458955223881,
+                0.2266352765747284,
+                0.3498564543835093
+              ],
+              "1": [
+                0.255830223880597,
+                0.20278650103136403,
+                0.30993828928877953
+              ],
+              "2": [
+                0.2791511194029851,
+                0.22192511299609932,
+                0.3349820143884892
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_top1_hit_rate.gain_over_identity.noise_neighbor_conflict_delete": {
+            "seed_mean": 0.0007773631840795973,
+            "seed_sd": 0.00502527871856159,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0025652985074626766,
+                -0.025698826403796168,
+                0.03223578257060399
+              ],
+              "1": [
+                0.004664179104477639,
+                -0.021329801727028818,
+                0.02962806773036014
+              ],
+              "2": [
+                -0.004897388059701524,
+                -0.03069914943973097,
+                0.01983071768278388
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_top1_hit_rate.gain_over_identity.typed": {
+            "seed_mean": -0.004042288557213928,
+            "seed_sd": 0.006985896125205534,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0037313432835821003,
+                -0.020067868385489407,
+                0.029042914550500027
+              ],
+              "1": [
+                -0.006063432835820892,
+                -0.029948978826775396,
+                0.01650954214990479
+              ],
+              "2": [
+                -0.009794776119402993,
+                -0.032081908388328036,
+                0.011643233743409422
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "auxiliary_label_rates.verbs_top1_hit_rate.typed_minus_control.noise_neighbor_conflict_delete": {
+            "seed_mean": -0.004819651741293525,
+            "seed_sd": 0.005947209406385334,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0011660447761194237,
+                -0.024904494755821464,
+                0.025957188013263466
+              ],
+              "1": [
+                -0.010727611940298531,
+                -0.030640198926205717,
+                0.010811028570006495
+              ],
+              "2": [
+                -0.0048973880597014685,
+                -0.02342452353066433,
+                0.01206048180315663
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.audio_cosine": {
+            "seed_mean": 0.017860214284694476,
+            "seed_sd": 0.007800367255230779,
+            "n_seeds": 3,
+            "positive_lower_bounds": 2,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.023989525054477982,
+                0.011323243804576822,
+                0.03668945594983143
+              ],
+              "1": [
+                0.009079844470963709,
+                -0.00603944610205612,
+                0.023242298641332513
+              ],
+              "2": [
+                0.02051127332864174,
+                0.008982552921288864,
+                0.032070783920586945
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.audio_r1": {
+            "seed_mean": 0.05483217592592593,
+            "seed_sd": 0.019239824438783252,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.05088975694444445,
+                0.024293664383561644,
+                0.0788644025221342
+              ],
+              "1": [
+                0.03786892361111111,
+                0.014686106642751409,
+                0.06239443456240332
+              ],
+              "2": [
+                0.07573784722222222,
+                0.042700425308901835,
+                0.11065969249429224
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.risk": {
+            "seed_mean": 0.4472373483564567,
+            "seed_sd": 0.14334010675688355,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.33096814900636673,
+                0.17482837253168926,
+                0.4807581522494645
+              ],
+              "1": [
+                0.403354835903479,
+                0.2660002247983474,
+                0.54957424411373
+              ],
+              "2": [
+                0.6073890601595243,
+                0.3817002135785173,
+                0.8508738816382032
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.sounds_bce": {
+            "seed_mean": -0.0014617702992701968,
+            "seed_sd": 0.003106420323886569,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.004282570159476664,
+                -0.009834807331140023,
+                0.0017013889482594606
+              ],
+              "1": [
+                -0.0019702667551529077,
+                -0.008101465928486167,
+                0.004248445900454035
+              ],
+              "2": [
+                0.0018675260168189804,
+                -0.005055877087653494,
+                0.008489735795146955
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.sounds_brier": {
+            "seed_mean": 0.0004614506582988219,
+            "seed_sd": 0.0007139148695409914,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                3.431815033157667e-05,
+                -0.0016961607812474345,
+                0.0017683310987195
+              ],
+              "1": [
+                6.440835810887317e-05,
+                -0.0018308232087773638,
+                0.001990768346538613
+              ],
+              "2": [
+                0.0012856254664560158,
+                -0.0006809741977470532,
+                0.003396867998479779
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.verbs_bce": {
+            "seed_mean": -0.0016330024825745365,
+            "seed_sd": 0.0007121272380217551,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.002421109917728851,
+                -0.004576602996157794,
+                -0.0004059923899236269
+              ],
+              "1": [
+                -0.0014421486816394867,
+                -0.003501482632729804,
+                0.000643828741814098
+              ],
+              "2": [
+                -0.0010357488483552718,
+                -0.0034581526547451755,
+                0.0012746874164643888
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.verbs_brier": {
+            "seed_mean": -0.0005392947550043809,
+            "seed_sd": 0.00031129227510555586,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.0008658359341400986,
+                -0.0015843695892147536,
+                -0.00018984676650173456
+              ],
+              "1": [
+                -0.0005061434349045157,
+                -0.0011910482276866084,
+                0.00019059211786187202
+              ],
+              "2": [
+                -0.00024590489596852823,
+                -0.0010617285981816544,
+                0.00056447890968209
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.video_cosine": {
+            "seed_mean": 0.005102411161782651,
+            "seed_sd": 0.007021236082216871,
+            "n_seeds": 3,
+            "positive_lower_bounds": 1,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.002992316539651559,
+                -0.02464553616299128,
+                0.009718861075036766
+              ],
+              "1": [
+                0.009542577382591035,
+                0.0054064702966503805,
+                0.013853266480170759
+              ],
+              "2": [
+                0.008756972642408477,
+                -0.0005666321490896571,
+                0.01568725735401614
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.noise_neighbor_conflict_delete.video_r1": {
+            "seed_mean": 0.009500386456407056,
+            "seed_sd": 0.004974691973072814,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.01215277798473835,
+                -0.004353288034443999,
+                0.029912090686308436
+              ],
+              "1": [
+                0.012586806085892022,
+                -0.006871344608238392,
+                0.03220386162208719
+              ],
+              "2": [
+                0.0037615752985907924,
+                -0.02500069824123346,
+                0.0310388448471138
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.audio_cosine": {
+            "seed_mean": 0.03327086310902679,
+            "seed_sd": 0.006183380317626321,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.038572672909746565,
+                0.02782094982806982,
+                0.049668848067861045
+              ],
+              "1": [
+                0.0264784244613515,
+                0.016675006579573166,
+                0.03694253913034369
+              ],
+              "2": [
+                0.03476149195598231,
+                0.024257225854026135,
+                0.04552467335526042
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.audio_r1": {
+            "seed_mean": 0.03667534722222222,
+            "seed_sd": 0.013816219530760024,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.033637152777777776,
+                0.012847944938565928,
+                0.05556771060913825
+              ],
+              "1": [
+                0.024631076388888888,
+                0.005419311714303585,
+                0.045189065691457385
+              ],
+              "2": [
+                0.0517578125,
+                0.02302589333994232,
+                0.08155608084839153
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.risk": {
+            "seed_mean": 0.3126187143088491,
+            "seed_sd": 0.06802335425084559,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.30785991572257543,
+                0.1619776054581701,
+                0.4549221096627184
+              ],
+              "1": [
+                0.2470997181824512,
+                0.08838805394881705,
+                0.4023522654423586
+              ],
+              "2": [
+                0.3828965090215206,
+                0.15888300082712153,
+                0.5947880777433683
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.sounds_bce": {
+            "seed_mean": 0.007132724638924831,
+            "seed_sd": 0.0030500988719752518,
+            "n_seeds": 3,
+            "positive_lower_bounds": 2,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.007064299942511652,
+                0.0027051588853450412,
+                0.011794430011759286
+              ],
+              "1": [
+                0.004117413799071478,
+                -0.0006433200138322647,
+                0.008942755562044224
+              ],
+              "2": [
+                0.010216460175191363,
+                0.004131585365276325,
+                0.01635644123687565
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.sounds_brier": {
+            "seed_mean": 0.003452630524946101,
+            "seed_sd": 0.000807508778798673,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.003843407641397789,
+                0.002734608330917021,
+                0.005058598391459845
+              ],
+              "1": [
+                0.0025240705258006025,
+                0.0012058853444899635,
+                0.0038796898038162037
+              ],
+              "2": [
+                0.0039904134076399105,
+                0.002318022759880268,
+                0.005797066020653772
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.verbs_bce": {
+            "seed_mean": 0.0032421611556653963,
+            "seed_sd": 0.0009694781994430352,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.003397062996454123,
+                0.002324347942906978,
+                0.0045617319790878475
+              ],
+              "1": [
+                0.002204558141076834,
+                0.0005179901424185445,
+                0.00403071735395031
+              ],
+              "2": [
+                0.004124862329465234,
+                0.0022983553349198837,
+                0.005921127092477394
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.verbs_brier": {
+            "seed_mean": 0.0011048752017409748,
+            "seed_sd": 0.00041219700968940384,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0010723468343106408,
+                0.000710954853721608,
+                0.0014614822893863288
+              ],
+              "1": [
+                0.0007099061137220511,
+                0.00012231928456391,
+                0.001331680546926403
+              ],
+              "2": [
+                0.0015323726571902323,
+                0.0008896229088467932,
+                0.0021713743554813017
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.video_cosine": {
+            "seed_mean": 0.013204953460781663,
+            "seed_sd": 0.0030888547638885807,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.00975729918314351,
+                0.006212760573384246,
+                0.013573306266382253
+              ],
+              "1": [
+                0.01413739969333013,
+                0.010165740587937556,
+                0.01833299580061084
+              ],
+              "2": [
+                0.015720161505871348,
+                0.011608013345510173,
+                0.019884096583530717
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "gain_over_identity.typed.video_r1": {
+            "seed_mean": 0.009741512545453454,
+            "seed_sd": 0.005144309284323519,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.015046296550685333,
+                -0.0007183910723261792,
+                0.030965439828314716
+              ],
+              "1": [
+                0.009403935439574221,
+                -0.009307790013769137,
+                0.028645833385226655
+              ],
+              "2": [
+                0.004774305646100806,
+                -0.022273680790887724,
+                0.03056636214407309
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.audio_cosine": {
+            "seed_mean": 0.015410648824332315,
+            "seed_sd": 0.0017296280549393248,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.014583147855268585,
+                0.009922583829025607,
+                0.020054609284788485
+              ],
+              "1": [
+                0.01739857999038779,
+                0.009445333471880514,
+                0.027781523687787343
+              ],
+              "2": [
+                0.014250218627340574,
+                0.009420168478083746,
+                0.019887618771553085
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.audio_r1": {
+            "seed_mean": -0.018156828703703703,
+            "seed_sd": 0.005427878460441423,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.017252604166666668,
+                -0.03414954206553755,
+                -0.0018501861750731014
+              ],
+              "1": [
+                -0.013237847222222222,
+                -0.03091446095793374,
+                0.003051863978770751
+              ],
+              "2": [
+                -0.023980034722222224,
+                -0.04152877385929548,
+                -0.007840096388249345
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.risk": {
+            "seed_mean": -0.13461863404760757,
+            "seed_sd": 0.10242076907890435,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                -0.023108233283791278,
+                -0.15311637801887715,
+                0.11648152064856516
+              ],
+              "1": [
+                -0.1562551177210278,
+                -0.26298342172285644,
+                -0.0574495678179121
+              ],
+              "2": [
+                -0.22449255113800368,
+                -0.42341652804449814,
+                -0.056918569693168546
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.sounds_bce": {
+            "seed_mean": 0.008594494938195028,
+            "seed_sd": 0.002638180006608282,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.011346870101988316,
+                0.007567074646584294,
+                0.01522583215947582
+              ],
+              "1": [
+                0.006087680554224385,
+                0.002539154939164502,
+                0.009641869069810615
+              ],
+              "2": [
+                0.008348934158372382,
+                0.004584151188747168,
+                0.011919495885246273
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.sounds_brier": {
+            "seed_mean": 0.0029911798666472787,
+            "seed_sd": 0.0007188558801980922,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0038090894910662123,
+                0.0025178720240178203,
+                0.00519630989506306
+              ],
+              "1": [
+                0.002459662167691729,
+                0.0013151465110340967,
+                0.0035905595992911698
+              ],
+              "2": [
+                0.002704787941183895,
+                0.001374463710705178,
+                0.0039665546169411455
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.verbs_bce": {
+            "seed_mean": 0.004875163638239933,
+            "seed_sd": 0.0011135198561259777,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.005818172914182974,
+                0.003968258481804856,
+                0.007842401037641772
+              ],
+              "1": [
+                0.0036467068227163204,
+                0.002114293565427584,
+                0.005241375099927988
+              ],
+              "2": [
+                0.0051606111778205056,
+                0.003369130218020167,
+                0.00702840951466831
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.verbs_brier": {
+            "seed_mean": 0.0016441699567453557,
+            "seed_sd": 0.00037928581881642003,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.0019381827684507396,
+                0.00130128191748515,
+                0.0026374963742747015
+              ],
+              "1": [
+                0.001216049548626567,
+                0.0006898048243481929,
+                0.0017606022817549913
+              ],
+              "2": [
+                0.0017782775531587605,
+                0.0011784929047405478,
+                0.002400534320670246
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.video_cosine": {
+            "seed_mean": 0.008102542298999012,
+            "seed_sd": 0.004195087434920622,
+            "n_seeds": 3,
+            "positive_lower_bounds": 3,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.01274961572279507,
+                0.0022077387520855153,
+                0.03311098795161409
+              ],
+              "1": [
+                0.0045948223107390935,
+                0.0031352785094118066,
+                0.006115506748585677
+              ],
+              "2": [
+                0.006963188863462872,
+                0.002643538253003953,
+                0.014471668725429057
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          },
+          "typed_minus_control.noise_neighbor_conflict_delete.video_r1": {
+            "seed_mean": 0.0002411260890463988,
+            "seed_sd": 0.003110812805922488,
+            "n_seeds": 3,
+            "positive_lower_bounds": 0,
+            "per_seed_point_and_95ci": {
+              "0": [
+                0.002893518565946983,
+                -0.009659746334691464,
+                0.015343653382471817
+              ],
+              "1": [
+                -0.0031828706463178,
+                -0.018939711995690143,
+                0.013367463207132987
+              ],
+              "2": [
+                0.0010127303475100133,
+                -0.01746002603528047,
+                0.018940681228345045
+              ]
+            },
+            "dispersion_definition": "Sample SD of seed point estimates, not a confidence interval."
+          }
+        }
+      },
+      "seed_averaged_video_bootstrap": {
+        "conflict": {
+          "absolute": {
+            "identity": {
+              "verbs_brier": [
+                0.026345727968199992,
+                0.024726897630007412,
+                0.027902639909218187
+              ],
+              "sounds_brier": [
+                0.09180230450281804,
+                0.08718408692986053,
+                0.0964545213406535
+              ],
+              "audio_cosine": [
+                0.6508283717040386,
+                0.6326828936282783,
+                0.6696321340747939
+              ],
+              "sounds_bce": [
+                0.3151040944719204,
+                0.29597757073657105,
+                0.33441844444932256
+              ],
+              "video_cosine": [
+                0.8988720951946798,
+                0.8919951336692856,
+                0.9058140921670047
+              ],
+              "verbs_bce": [
+                0.0842713082658722,
+                0.07929889172018183,
+                0.08914433522228278
+              ],
+              "video_r1": [
+                0.7733892736594296,
+                0.7030444514482647,
+                0.8366880576249369
+              ],
+              "audio_r1": [
+                0.4984447337962962,
+                0.4244220580982024,
+                0.5719049590661883
+              ],
+              "risk": [
+                6.115967508095006,
+                5.499274978918579,
+                6.745816614991735
+              ]
+            },
+            "typed": {
+              "verbs_brier": [
+                0.025240852766459015,
+                0.023688862607515734,
+                0.026741288871573034
+              ],
+              "sounds_brier": [
+                0.08834967397787194,
+                0.08393187639475537,
+                0.09283970524329088
+              ],
+              "audio_cosine": [
+                0.6840992348130653,
+                0.6673742880943885,
+                0.7006878289177354
+              ],
+              "sounds_bce": [
+                0.30797136983299556,
+                0.2888882059615601,
+                0.32771329647396347
+              ],
+              "video_cosine": [
+                0.9120770486554614,
+                0.9065203180458777,
+                0.9177166720759466
+              ],
+              "verbs_bce": [
+                0.0810291471102068,
+                0.07626235517141446,
+                0.08576029608715754
+              ],
+              "video_r1": [
+                0.783130786204883,
+                0.7126547135077965,
+                0.8468271481464106
+              ],
+              "audio_r1": [
+                0.5351200810185186,
+                0.45866779704670324,
+                0.6085748419857633
+              ],
+              "risk": [
+                5.8033487937861565,
+                5.203151346364389,
+                6.425036981624846
+              ]
+            },
+            "noise_neighbor_conflict_delete": {
+              "verbs_brier": [
+                0.026885022723204373,
+                0.025392308846262108,
+                0.028310961640398445
+              ],
+              "sounds_brier": [
+                0.09134085384451922,
+                0.08697042589235877,
+                0.09578095345876235
+              ],
+              "audio_cosine": [
+                0.6686885859887332,
+                0.6507797082161692,
+                0.6864806236442732
+              ],
+              "sounds_bce": [
+                0.31656586477119064,
+                0.2975922137191943,
+                0.3364846498595127
+              ],
+              "video_cosine": [
+                0.9039745063564624,
+                0.8923034496580594,
+                0.9129663093834336
+              ],
+              "verbs_bce": [
+                0.08590431074844673,
+                0.08125452059949816,
+                0.09048912178979956
+              ],
+              "video_r1": [
+                0.7828896601158366,
+                0.7115737567116142,
+                0.8476739009328619
+              ],
+              "audio_r1": [
+                0.5532769097222222,
+                0.47662554214287867,
+                0.6274291472836503
+              ],
+              "risk": [
+                5.6687301597385495,
+                5.071992206431895,
+                6.289693052650281
+              ]
+            }
+          },
+          "gain_over_identity": {
+            "typed": {
+              "verbs_brier": [
+                0.0011048752017409748,
+                0.0007046250558458949,
+                0.001525926752662414
+              ],
+              "sounds_brier": [
+                0.003452630524946101,
+                0.0023917669900138643,
+                0.004593426464131333
+              ],
+              "audio_cosine": [
+                0.03327086310902679,
+                0.023806591444464613,
+                0.043062810443998976
+              ],
+              "sounds_bce": [
+                0.007132724638924829,
+                0.0028977076204809455,
+                0.011530159718471305
+              ],
+              "video_cosine": [
+                0.013204953460781661,
+                0.010148024225622117,
+                0.01633557576995939
+              ],
+              "verbs_bce": [
+                0.0032421611556653963,
+                0.002102410735955156,
+                0.004408283916812607
+              ],
+              "video_r1": [
+                0.009741512545453454,
+                -0.0040937885891044,
+                0.022666491803835953
+              ],
+              "audio_r1": [
+                0.036675347222222224,
+                0.01921035917043801,
+                0.05474066458479944
+              ],
+              "risk": [
+                0.31261871430884913,
+                0.17054130462881487,
+                0.44623894825234134
+              ]
+            },
+            "noise_neighbor_conflict_delete": {
+              "verbs_brier": [
+                -0.0005392947550043809,
+                -0.0010462584692824254,
+                -1.9946190565015518e-05
+              ],
+              "sounds_brier": [
+                0.0004614506582988221,
+                -0.000903303808614458,
+                0.0019696664542054594
+              ],
+              "audio_cosine": [
+                0.017860214284694483,
+                0.006309196951561382,
+                0.029432939640685545
+              ],
+              "sounds_bce": [
+                -0.0014617702992701966,
+                -0.0065859544959896415,
+                0.0036782193118933874
+              ],
+              "video_cosine": [
+                0.005102411161782648,
+                -0.005281460389735607,
+                0.011892160242315595
+              ],
+              "verbs_bce": [
+                -0.0016330024825745363,
+                -0.0031404083187143083,
+                -9.764717894688465e-05
+              ],
+              "video_r1": [
+                0.009500386456407058,
+                -0.0033091589900034056,
+                0.022379401193791382
+              ],
+              "audio_r1": [
+                0.05483217592592592,
+                0.03426310867228835,
+                0.07623984426408749
+              ],
+              "risk": [
+                0.4472373483564567,
+                0.3283804097631772,
+                0.5676422527765688
+              ]
+            }
+          },
+          "typed_minus_control": {
+            "noise_neighbor_conflict_delete": {
+              "verbs_brier": [
+                0.0016441699567453555,
+                0.0012446429347013088,
+                0.0020741643439007567
+              ],
+              "sounds_brier": [
+                0.002991179866647279,
+                0.0022419579767368053,
+                0.003769275279246327
+              ],
+              "audio_cosine": [
+                0.015410648824332317,
+                0.01023357357600317,
+                0.021330083951394303
+              ],
+              "sounds_bce": [
+                0.008594494938195026,
+                0.0064400608960165796,
+                0.01087796541936977
+              ],
+              "video_cosine": [
+                0.008102542298999014,
+                0.002985159847472298,
+                0.017521110611467203
+              ],
+              "verbs_bce": [
+                0.004875163638239933,
+                0.00369649504593555,
+                0.006146185644778506
+              ],
+              "video_r1": [
+                0.0002411260890463988,
+                -0.009935796794675588,
+                0.010159320477197241
+              ],
+              "audio_r1": [
+                -0.018156828703703706,
+                -0.028344714410154306,
+                -0.008161482951232521
+              ],
+              "risk": [
+                -0.13461863404760757,
+                -0.23841867398813188,
+                -0.04184802135747314
+              ]
+            }
+          },
+          "auxiliary_label_rates": {
+            "verbs_top1_hit_rate": {
+              "eligible_horizons": 536.0,
+              "absolute": {
+                "identity": [
+                  0.2786847014925373,
+                  0.2289785749546024,
+                  0.32726931144514865
+                ],
+                "typed": [
+                  0.2746424129353233,
+                  0.2247847128038979,
+                  0.3229564524187386
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.2794620646766169,
+                  0.2314015258881331,
+                  0.3257021294433266
+                ]
+              },
+              "gain_over_identity": {
+                "typed": [
+                  -0.004042288557214002,
+                  -0.017836505901702805,
+                  0.009364728430523873
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.0007773631840795603,
+                  -0.0157623149100302,
+                  0.016093144938497592
+                ]
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": [
+                  -0.0048196517412935624,
+                  -0.018586635732936993,
+                  0.009061426970118285
+                ]
+              },
+              "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+            },
+            "verbs_last_top1_hit_rate": {
+              "eligible_horizons": 213.0,
+              "absolute": {
+                "identity": [
+                  0.34174491392801254,
+                  0.28440118397085606,
+                  0.39797573864197006
+                ],
+                "typed": [
+                  0.3493740219092332,
+                  0.2880241955980277,
+                  0.4101722473541059
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.34761345852895154,
+                  0.2871669185711755,
+                  0.4092679127725856
+                ]
+              },
+              "gain_over_identity": {
+                "typed": [
+                  0.007629107981220684,
+                  -0.011968679726690933,
+                  0.02662037037037035
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.005868544600938996,
+                  -0.012441309276969166,
+                  0.02381026415541326
+                ]
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": [
+                  0.0017605633802816878,
+                  -0.010271317829457342,
+                  0.01325757575757575
+                ]
+              },
+              "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+            },
+            "sounds_top1_hit_rate": {
+              "eligible_horizons": 929.0,
+              "absolute": {
+                "identity": [
+                  0.38679583781844273,
+                  0.29766029210881156,
+                  0.4748332381677978
+                ],
+                "typed": [
+                  0.4038392536777897,
+                  0.31418563770075925,
+                  0.4912498605394951
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.417967348403301,
+                  0.32674448399094663,
+                  0.5052461231709445
+                ]
+              },
+              "gain_over_identity": {
+                "typed": [
+                  0.01704341585934699,
+                  -0.0009434815014051219,
+                  0.03649153071254803
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.031171510584858286,
+                  0.012436613486320898,
+                  0.05238411154209752
+                ]
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": [
+                  -0.014128094725511298,
+                  -0.026899337315144205,
+                  -0.0032756514949640898
+                ]
+              },
+              "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+            },
+            "sounds_last_top1_hit_rate": {
+              "eligible_horizons": 264.0,
+              "absolute": {
+                "identity": [
+                  0.377209595959596,
+                  0.2965840665627772,
+                  0.4567978339311365
+                ],
+                "typed": [
+                  0.3953598484848485,
+                  0.3144503240605377,
+                  0.47458378708378707
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.4021464646464646,
+                  0.3188198659721325,
+                  0.48218984530731857
+                ]
+              },
+              "gain_over_identity": {
+                "typed": [
+                  0.018150252525252486,
+                  -0.0021060872617241263,
+                  0.03947368421052633
+                ],
+                "noise_neighbor_conflict_delete": [
+                  0.024936868686868563,
+                  0.005642365982081063,
+                  0.04542483660130714
+                ]
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": [
+                  -0.006786616161616077,
+                  -0.0199624630726391,
+                  0.005449048064918826
+                ]
+              },
+              "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+            }
+          },
+          "ci_definition": "95% percentile CI; resample videos with replacement and keep all their windows",
+          "difference_direction": "risk/BCE/Brier: control minus typed; retrieval/cosine/label-rate: typed minus control; positive favors WorldTriage",
+          "bootstrap_replicates": 10000,
+          "n_videos": 67,
+          "n_windows": 288,
+          "n_trained_seeds": 3,
+          "conditional_inference": "Mean prediction effect of these fixed trained models on new source videos; average aligned per-window scores across seeds first, then resample videos. Does not include training-seed population uncertainty; see seed SD/per-seed CIs.",
+          "auxiliary_ratio_definition": "Average per-window hit numerators over frozen seeds before cluster resampling; divide by shared eligible-target counts, never count replicated seed/windows independently."
+        }
+      },
+      "clean_change_seed_aggregates": {},
+      "per_seed": {
+        "0": {
+          "families": {
+            "conflict": {
+              "absolute": {
+                "identity": {
+                  "video_r1": [
+                    0.7651909711227441,
+                    0.6826111843849493,
+                    0.8400636781588285
+                  ],
+                  "video_cosine": [
+                    0.898215406263868,
+                    0.8910767884003546,
+                    0.9053791841253133
+                  ],
+                  "audio_r1": [
+                    0.5081380208333334,
+                    0.43172868816254417,
+                    0.5863461115169907
+                  ],
+                  "audio_cosine": [
+                    0.6506797189617323,
+                    0.6324117626786093,
+                    0.6695591220785467
+                  ],
+                  "risk": [
+                    6.058907032426861,
+                    5.402038429316219,
+                    6.723695072236998
+                  ],
+                  "verbs_bce": [
+                    0.08699398474871284,
+                    0.08170662888181614,
+                    0.09222542559998095
+                  ],
+                  "verbs_brier": [
+                    0.027250138505931117,
+                    0.02552845513090765,
+                    0.028910623285860908
+                  ],
+                  "sounds_bce": [
+                    0.31611861583466333,
+                    0.2966932607594669,
+                    0.3362890801794331
+                  ],
+                  "sounds_brier": [
+                    0.09314529637857857,
+                    0.08812871212296786,
+                    0.09810938894766007
+                  ]
+                },
+                "typed": {
+                  "video_r1": [
+                    0.7802372676734295,
+                    0.6962224771556091,
+                    0.8554966902700224
+                  ],
+                  "video_cosine": [
+                    0.9079727054470115,
+                    0.9007201423727237,
+                    0.9150748586206301
+                  ],
+                  "audio_r1": [
+                    0.5417751736111112,
+                    0.46209456189390646,
+                    0.6214398588162032
+                  ],
+                  "audio_cosine": [
+                    0.6892523918714788,
+                    0.6717384953865073,
+                    0.7066834911940408
+                  ],
+                  "risk": [
+                    5.751047116704285,
+                    5.113945199579985,
+                    6.4019353991085275
+                  ],
+                  "verbs_bce": [
+                    0.08359692175225872,
+                    0.07834174751999849,
+                    0.08880805258482297
+                  ],
+                  "verbs_brier": [
+                    0.026177791671620473,
+                    0.024456804760537684,
+                    0.02785925394661501
+                  ],
+                  "sounds_bce": [
+                    0.30905431589215165,
+                    0.2895272812820984,
+                    0.32977256277846423
+                  ],
+                  "sounds_brier": [
+                    0.08930188873718078,
+                    0.08452755984881787,
+                    0.09403564177407112
+                  ]
+                },
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.7773437491074825,
+                    0.6968727155064843,
+                    0.8508162870586031
+                  ],
+                  "video_cosine": [
+                    0.8952230897242165,
+                    0.8715948141694502,
+                    0.9107931544003872
+                  ],
+                  "audio_r1": [
+                    0.5590277777777778,
+                    0.48040382412576366,
+                    0.6377070237296539
+                  ],
+                  "audio_cosine": [
+                    0.6746692440162102,
+                    0.6565652691364732,
+                    0.6927564746079271
+                  ],
+                  "risk": [
+                    5.727938883420494,
+                    5.089295331951925,
+                    6.3772137216553855
+                  ],
+                  "verbs_bce": [
+                    0.0894150946664417,
+                    0.0845521353189384,
+                    0.09417741814842098
+                  ],
+                  "verbs_brier": [
+                    0.028115974440071214,
+                    0.026563577654706377,
+                    0.029619976372016233
+                  ],
+                  "sounds_bce": [
+                    0.32040118599413997,
+                    0.3006454198501673,
+                    0.34106303296288615
+                  ],
+                  "sounds_brier": [
+                    0.093110978228247,
+                    0.08826154876283492,
+                    0.09793379661782066
+                  ]
+                }
+              },
+              "gain_over_identity": {
+                "typed": {
+                  "video_r1": [
+                    0.015046296550685333,
+                    -0.0007183910723261792,
+                    0.030965439828314716
+                  ],
+                  "video_cosine": [
+                    0.00975729918314351,
+                    0.006212760573384246,
+                    0.013573306266382253
+                  ],
+                  "audio_r1": [
+                    0.033637152777777776,
+                    0.012847944938565928,
+                    0.05556771060913825
+                  ],
+                  "audio_cosine": [
+                    0.038572672909746565,
+                    0.02782094982806982,
+                    0.049668848067861045
+                  ],
+                  "risk": [
+                    0.30785991572257543,
+                    0.1619776054581701,
+                    0.4549221096627184
+                  ],
+                  "verbs_bce": [
+                    0.003397062996454123,
+                    0.002324347942906978,
+                    0.0045617319790878475
+                  ],
+                  "verbs_brier": [
+                    0.0010723468343106408,
+                    0.000710954853721608,
+                    0.0014614822893863288
+                  ],
+                  "sounds_bce": [
+                    0.007064299942511652,
+                    0.0027051588853450412,
+                    0.011794430011759286
+                  ],
+                  "sounds_brier": [
+                    0.003843407641397789,
+                    0.002734608330917021,
+                    0.005058598391459845
+                  ]
+                },
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.01215277798473835,
+                    -0.004353288034443999,
+                    0.029912090686308436
+                  ],
+                  "video_cosine": [
+                    -0.002992316539651559,
+                    -0.02464553616299128,
+                    0.009718861075036766
+                  ],
+                  "audio_r1": [
+                    0.05088975694444445,
+                    0.024293664383561644,
+                    0.0788644025221342
+                  ],
+                  "audio_cosine": [
+                    0.023989525054477982,
+                    0.011323243804576822,
+                    0.03668945594983143
+                  ],
+                  "risk": [
+                    0.33096814900636673,
+                    0.17482837253168926,
+                    0.4807581522494645
+                  ],
+                  "verbs_bce": [
+                    -0.002421109917728851,
+                    -0.004576602996157794,
+                    -0.0004059923899236269
+                  ],
+                  "verbs_brier": [
+                    -0.0008658359341400986,
+                    -0.0015843695892147536,
+                    -0.00018984676650173456
+                  ],
+                  "sounds_bce": [
+                    -0.004282570159476664,
+                    -0.009834807331140023,
+                    0.0017013889482594606
+                  ],
+                  "sounds_brier": [
+                    3.431815033157667e-05,
+                    -0.0016961607812474345,
+                    0.0017683310987195
+                  ]
+                }
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.002893518565946983,
+                    -0.009659746334691464,
+                    0.015343653382471817
+                  ],
+                  "video_cosine": [
+                    0.01274961572279507,
+                    0.0022077387520855153,
+                    0.03311098795161409
+                  ],
+                  "audio_r1": [
+                    -0.017252604166666668,
+                    -0.03414954206553755,
+                    -0.0018501861750731014
+                  ],
+                  "audio_cosine": [
+                    0.014583147855268585,
+                    0.009922583829025607,
+                    0.020054609284788485
+                  ],
+                  "risk": [
+                    -0.023108233283791278,
+                    -0.15311637801887715,
+                    0.11648152064856516
+                  ],
+                  "verbs_bce": [
+                    0.005818172914182974,
+                    0.003968258481804856,
+                    0.007842401037641772
+                  ],
+                  "verbs_brier": [
+                    0.0019381827684507396,
+                    0.00130128191748515,
+                    0.0026374963742747015
+                  ],
+                  "sounds_bce": [
+                    0.011346870101988316,
+                    0.007567074646584294,
+                    0.01522583215947582
+                  ],
+                  "sounds_brier": [
+                    0.0038090894910662123,
+                    0.0025178720240178203,
+                    0.00519630989506306
+                  ]
+                }
+              },
+              "auxiliary_label_rates": {
+                "verbs_top1_hit_rate": {
+                  "eligible_horizons": 536.0,
+                  "absolute": {
+                    "identity": [
+                      0.285214552238806,
+                      0.225564452632905,
+                      0.34353659413673826
+                    ],
+                    "typed": [
+                      0.2889458955223881,
+                      0.2266352765747284,
+                      0.3498564543835093
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.28777985074626866,
+                      0.22524717775515868,
+                      0.3494853932584269
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.0037313432835821003,
+                      -0.020067868385489407,
+                      0.029042914550500027
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.0025652985074626766,
+                      -0.025698826403796168,
+                      0.03223578257060399
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      0.0011660447761194237,
+                      -0.024904494755821464,
+                      0.025957188013263466
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "verbs_last_top1_hit_rate": {
+                  "eligible_horizons": 213.0,
+                  "absolute": {
+                    "identity": [
+                      0.3562206572769953,
+                      0.2880428521338409,
+                      0.4225611105115476
+                    ],
+                    "typed": [
+                      0.35563380281690143,
+                      0.28497310337805737,
+                      0.42456172289925476
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.3415492957746479,
+                      0.27347708288648986,
+                      0.4076841560919146
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      -0.0005868544600938774,
+                      -0.032222587719298236,
+                      0.03205170157068067
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      -0.014671361502347435,
+                      -0.046591939472444686,
+                      0.017299321771978026
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      0.014084507042253558,
+                      -0.01025664251207726,
+                      0.03941509774337442
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "sounds_top1_hit_rate": {
+                  "eligible_horizons": 929.0,
+                  "absolute": {
+                    "identity": [
+                      0.379978471474704,
+                      0.28837916214077863,
+                      0.4699963573274049
+                    ],
+                    "typed": [
+                      0.3877825618945102,
+                      0.2974385051773518,
+                      0.47598673586118456
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.4019106566200215,
+                      0.30974477958236657,
+                      0.4920362762433971
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.007804090419806231,
+                      -0.016468761404507405,
+                      0.03353367370542944
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.02193218514531753,
+                      -0.0035899280575539334,
+                      0.05169564582115717
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.014128094725511298,
+                      -0.03087434151039821,
+                      0.0019006762690185613
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "sounds_last_top1_hit_rate": {
+                  "eligible_horizons": 264.0,
+                  "absolute": {
+                    "identity": [
+                      0.3721590909090909,
+                      0.2901213862189025,
+                      0.4551174164346475
+                    ],
+                    "typed": [
+                      0.37452651515151514,
+                      0.2923151750972763,
+                      0.45650232919254663
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.3821022727272727,
+                      0.29636999470668823,
+                      0.4665191549003322
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.002367424242424254,
+                      -0.02596200980392164,
+                      0.030888168518871936
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.009943181818181823,
+                      -0.016666666666666663,
+                      0.03808639129298327
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.007575757575757569,
+                      -0.026163365199007308,
+                      0.010339274569823748
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                }
+              },
+              "ci_definition": "95% percentile CI; resample videos with replacement and keep all their windows",
+              "difference_direction": "risk/BCE/Brier: control minus typed; retrieval/cosine/label-rate: typed minus control; positive favors WorldTriage",
+              "bootstrap_replicates": 10000,
+              "n_videos": 67,
+              "n_windows": 288,
+              "routing": {
+                "selected_fraction": 0.09798329598696272,
+                "noise_fraction": 0.0025463434508046444,
+                "conflict_fraction": 0.09543695253615808,
+                "valid_event_count": 9818,
+                "selected_event_count": 962,
+                "identical_masks_for_all_operators": true
+              }
+            }
+          },
+          "frozen_policy": {
+            "noise_threshold": 0.7,
+            "conflict_threshold": 0.9,
+            "noise_blend": 0.25,
+            "conflict_blend": 0.75,
+            "identity": false,
+            "source": "$WORLDTRIAGE_DATA/auto/aligned_calibration_dev_s0.json",
+            "criterion": "max target-family mean over typed candidates plus identity, subject to every family CI lower bound >= -max_worst_drop",
+            "max_worst_drop": 0.02,
+            "dev_macro_gain": 0.5532622484283315,
+            "dev_worst_lower_bound": -0.0015004549554762864,
+            "families": [
+              "conflict",
+              "delay",
+              "noise",
+              "stale"
+            ],
+            "target_families": [
+              "noise",
+              "conflict"
+            ],
+            "dev_estimates": [
+              [
+                1.027565638638205,
+                0.6814246187718705,
+                1.4228986660131446
+              ],
+              [
+                0.0003696220616499583,
+                -0.0002725655341244718,
+                0.0013570349723605413
+              ],
+              [
+                0.07895885821845797,
+                0.051046538698249176,
+                0.11046909159761928
+              ],
+              [
+                -0.0006419693430264791,
+                -0.0015004549554762864,
+                8.535071921786972e-06
+              ]
+            ]
+          },
+          "clean_change_diagnostics": {
+            "not_computed": "No matching development result supplied."
+          }
+        },
+        "1": {
+          "families": {
+            "conflict": {
+              "absolute": {
+                "identity": {
+                  "video_r1": [
+                    0.8083043971693971,
+                    0.7420915660233054,
+                    0.8669262960969958
+                  ],
+                  "video_cosine": [
+                    0.8987314641061757,
+                    0.8918058787246474,
+                    0.9056806279485728
+                  ],
+                  "audio_r1": [
+                    0.4971788194444444,
+                    0.4205383512449789,
+                    0.5722459315635309
+                  ],
+                  "audio_cosine": [
+                    0.6499946273656355,
+                    0.6315033182043257,
+                    0.668972430971583
+                  ],
+                  "risk": [
+                    5.856628572050896,
+                    5.247720536376271,
+                    6.480958329610619
+                  ],
+                  "verbs_bce": [
+                    0.08259676314547607,
+                    0.07714170678700462,
+                    0.08790285611335033
+                  ],
+                  "verbs_brier": [
+                    0.025730835820367146,
+                    0.02394030078498539,
+                    0.0274773806303928
+                  ],
+                  "sounds_bce": [
+                    0.310354935289878,
+                    0.2893235807755931,
+                    0.33176292251300765
+                  ],
+                  "sounds_brier": [
+                    0.08933171045242085,
+                    0.08443498393637942,
+                    0.09421509659509279
+                  ]
+                },
+                "typed": {
+                  "video_r1": [
+                    0.8177083326089714,
+                    0.7590127048461075,
+                    0.8710811515826861
+                  ],
+                  "video_cosine": [
+                    0.9128688637995057,
+                    0.9065802116534858,
+                    0.9190113979681293
+                  ],
+                  "audio_r1": [
+                    0.5218098958333334,
+                    0.4455680011243174,
+                    0.5940647043213259
+                  ],
+                  "audio_cosine": [
+                    0.676473051826987,
+                    0.6578880751255446,
+                    0.6946847593438419
+                  ],
+                  "risk": [
+                    5.6095288538684445,
+                    5.029908839621954,
+                    6.221689937187357
+                  ],
+                  "verbs_bce": [
+                    0.08039220500439923,
+                    0.07539582286770767,
+                    0.0853232540433533
+                  ],
+                  "verbs_brier": [
+                    0.025020929706645094,
+                    0.023377743541874708,
+                    0.02660070225694786
+                  ],
+                  "sounds_bce": [
+                    0.3062375214908065,
+                    0.28514015269399595,
+                    0.32778663553991155
+                  ],
+                  "sounds_brier": [
+                    0.08680763992662024,
+                    0.08200827189349233,
+                    0.09157599984729736
+                  ]
+                },
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.8208912032552891,
+                    0.7600563053038527,
+                    0.8766685534069149
+                  ],
+                  "video_cosine": [
+                    0.9082740414887667,
+                    0.9014847159355236,
+                    0.9147698252994644
+                  ],
+                  "audio_r1": [
+                    0.5350477430555556,
+                    0.45657260728668514,
+                    0.6120537672305765
+                  ],
+                  "audio_cosine": [
+                    0.6590744718365992,
+                    0.6382805854560468,
+                    0.6799078623841508
+                  ],
+                  "risk": [
+                    5.453273736147417,
+                    4.886195730394159,
+                    6.050113721208184
+                  ],
+                  "verbs_bce": [
+                    0.08403891182711555,
+                    0.07874835767841615,
+                    0.08930531710514501
+                  ],
+                  "verbs_brier": [
+                    0.026236979255271662,
+                    0.024496963157649397,
+                    0.02790688120761236
+                  ],
+                  "sounds_bce": [
+                    0.3123252020450309,
+                    0.29136989513776296,
+                    0.3336338113345479
+                  ],
+                  "sounds_brier": [
+                    0.08926730209431197,
+                    0.08449413671904998,
+                    0.09405815655019127
+                  ]
+                }
+              },
+              "gain_over_identity": {
+                "typed": {
+                  "video_r1": [
+                    0.009403935439574221,
+                    -0.009307790013769137,
+                    0.028645833385226655
+                  ],
+                  "video_cosine": [
+                    0.01413739969333013,
+                    0.010165740587937556,
+                    0.01833299580061084
+                  ],
+                  "audio_r1": [
+                    0.024631076388888888,
+                    0.005419311714303585,
+                    0.045189065691457385
+                  ],
+                  "audio_cosine": [
+                    0.0264784244613515,
+                    0.016675006579573166,
+                    0.03694253913034369
+                  ],
+                  "risk": [
+                    0.2470997181824512,
+                    0.08838805394881705,
+                    0.4023522654423586
+                  ],
+                  "verbs_bce": [
+                    0.002204558141076834,
+                    0.0005179901424185445,
+                    0.00403071735395031
+                  ],
+                  "verbs_brier": [
+                    0.0007099061137220511,
+                    0.00012231928456391,
+                    0.001331680546926403
+                  ],
+                  "sounds_bce": [
+                    0.004117413799071478,
+                    -0.0006433200138322647,
+                    0.008942755562044224
+                  ],
+                  "sounds_brier": [
+                    0.0025240705258006025,
+                    0.0012058853444899635,
+                    0.0038796898038162037
+                  ]
+                },
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.012586806085892022,
+                    -0.006871344608238392,
+                    0.03220386162208719
+                  ],
+                  "video_cosine": [
+                    0.009542577382591035,
+                    0.0054064702966503805,
+                    0.013853266480170759
+                  ],
+                  "audio_r1": [
+                    0.03786892361111111,
+                    0.014686106642751409,
+                    0.06239443456240332
+                  ],
+                  "audio_cosine": [
+                    0.009079844470963709,
+                    -0.00603944610205612,
+                    0.023242298641332513
+                  ],
+                  "risk": [
+                    0.403354835903479,
+                    0.2660002247983474,
+                    0.54957424411373
+                  ],
+                  "verbs_bce": [
+                    -0.0014421486816394867,
+                    -0.003501482632729804,
+                    0.000643828741814098
+                  ],
+                  "verbs_brier": [
+                    -0.0005061434349045157,
+                    -0.0011910482276866084,
+                    0.00019059211786187202
+                  ],
+                  "sounds_bce": [
+                    -0.0019702667551529077,
+                    -0.008101465928486167,
+                    0.004248445900454035
+                  ],
+                  "sounds_brier": [
+                    6.440835810887317e-05,
+                    -0.0018308232087773638,
+                    0.001990768346538613
+                  ]
+                }
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    -0.0031828706463178,
+                    -0.018939711995690143,
+                    0.013367463207132987
+                  ],
+                  "video_cosine": [
+                    0.0045948223107390935,
+                    0.0031352785094118066,
+                    0.006115506748585677
+                  ],
+                  "audio_r1": [
+                    -0.013237847222222222,
+                    -0.03091446095793374,
+                    0.003051863978770751
+                  ],
+                  "audio_cosine": [
+                    0.01739857999038779,
+                    0.009445333471880514,
+                    0.027781523687787343
+                  ],
+                  "risk": [
+                    -0.1562551177210278,
+                    -0.26298342172285644,
+                    -0.0574495678179121
+                  ],
+                  "verbs_bce": [
+                    0.0036467068227163204,
+                    0.002114293565427584,
+                    0.005241375099927988
+                  ],
+                  "verbs_brier": [
+                    0.001216049548626567,
+                    0.0006898048243481929,
+                    0.0017606022817549913
+                  ],
+                  "sounds_bce": [
+                    0.006087680554224385,
+                    0.002539154939164502,
+                    0.009641869069810615
+                  ],
+                  "sounds_brier": [
+                    0.002459662167691729,
+                    0.0013151465110340967,
+                    0.0035905595992911698
+                  ]
+                }
+              },
+              "auxiliary_label_rates": {
+                "verbs_top1_hit_rate": {
+                  "eligible_horizons": 536.0,
+                  "absolute": {
+                    "identity": [
+                      0.2618936567164179,
+                      0.20415860708285435,
+                      0.3193416917775122
+                    ],
+                    "typed": [
+                      0.255830223880597,
+                      0.20278650103136403,
+                      0.30993828928877953
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.26655783582089554,
+                      0.2131937183143219,
+                      0.32008943496031406
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      -0.006063432835820892,
+                      -0.029948978826775396,
+                      0.01650954214990479
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.004664179104477639,
+                      -0.021329801727028818,
+                      0.02962806773036014
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.010727611940298531,
+                      -0.030640198926205717,
+                      0.010811028570006495
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "verbs_last_top1_hit_rate": {
+                  "eligible_horizons": 213.0,
+                  "absolute": {
+                    "identity": [
+                      0.31279342723004694,
+                      0.25,
+                      0.37501376651982365
+                    ],
+                    "typed": [
+                      0.32511737089201875,
+                      0.2594136120769246,
+                      0.3919085421808746
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.34624413145539906,
+                      0.2783816425120773,
+                      0.41459379483500713
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.012323943661971815,
+                      -0.019832432827102817,
+                      0.04433760683760685
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.033450704225352124,
+                      0.001735712920489291,
+                      0.06514938214662234
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.02112676056338031,
+                      -0.046116504854368856,
+                      0.003379146191646147
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "sounds_top1_hit_rate": {
+                  "eligible_horizons": 929.0,
+                  "absolute": {
+                    "identity": [
+                      0.39747039827771796,
+                      0.3052750201630043,
+                      0.48671835363909144
+                    ],
+                    "typed": [
+                      0.4114639397201292,
+                      0.31827815563360723,
+                      0.5007779116555268
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.4263993541442411,
+                      0.33266946633587197,
+                      0.514541165781381
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.013993541442411217,
+                      -0.0058938790351395565,
+                      0.036369632104350576
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.028928955866523165,
+                      0.010251588065474953,
+                      0.050661463610266765
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.014935414424111948,
+                      -0.031036930032210367,
+                      -0.0004222030345077399
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "sounds_last_top1_hit_rate": {
+                  "eligible_horizons": 264.0,
+                  "absolute": {
+                    "identity": [
+                      0.3915719696969697,
+                      0.30486413393086886,
+                      0.4747026649400218
+                    ],
+                    "typed": [
+                      0.4053030303030303,
+                      0.31770638992537314,
+                      0.4890267175572519
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.41240530303030304,
+                      0.32384011125787443,
+                      0.4955637192400865
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.013731060606060552,
+                      -0.012553241925288252,
+                      0.040865613117870736
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.020833333333333315,
+                      -0.0036104353058128463,
+                      0.046175373134328346
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.007102272727272763,
+                      -0.025398406374502025,
+                      0.011691350044964055
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                }
+              },
+              "ci_definition": "95% percentile CI; resample videos with replacement and keep all their windows",
+              "difference_direction": "risk/BCE/Brier: control minus typed; retrieval/cosine/label-rate: typed minus control; positive favors WorldTriage",
+              "bootstrap_replicates": 10000,
+              "n_videos": 67,
+              "n_windows": 288,
+              "routing": {
+                "selected_fraction": 0.088816459564066,
+                "noise_fraction": 0.003564880831126502,
+                "conflict_fraction": 0.0852515787329395,
+                "valid_event_count": 9818,
+                "selected_event_count": 872,
+                "identical_masks_for_all_operators": true
+              }
+            }
+          },
+          "frozen_policy": {
+            "noise_threshold": 0.7,
+            "conflict_threshold": 0.9,
+            "noise_blend": 0.25,
+            "conflict_blend": 0.75,
+            "identity": false,
+            "source": "$WORLDTRIAGE_DATA/auto/aligned_calibration_dev_s1.json",
+            "criterion": "max target-family mean over typed candidates plus identity, subject to every family CI lower bound >= -max_worst_drop",
+            "max_worst_drop": 0.02,
+            "dev_macro_gain": 0.4723503176226384,
+            "dev_worst_lower_bound": -0.004055380448250929,
+            "families": [
+              "conflict",
+              "delay",
+              "noise",
+              "stale"
+            ],
+            "target_families": [
+              "noise",
+              "conflict"
+            ],
+            "dev_estimates": [
+              [
+                0.89360003794233,
+                0.6283327599263098,
+                1.1753118238953488
+              ],
+              [
+                -0.0011995827986134423,
+                -0.004055380448250929,
+                0.00042249573361025913
+              ],
+              [
+                0.051100597302946776,
+                0.025626885994136255,
+                0.07876331027390458
+              ],
+              [
+                0.002970196306705475,
+                -0.0030792529978145903,
+                0.012284111587192094
+              ]
+            ]
+          },
+          "clean_change_diagnostics": {
+            "not_computed": "No matching development result supplied."
+          }
+        },
+        "2": {
+          "families": {
+            "conflict": {
+              "absolute": {
+                "identity": {
+                  "video_r1": [
+                    0.7466724526861476,
+                    0.6733144302518311,
+                    0.8146804754011273
+                  ],
+                  "video_cosine": [
+                    0.8996694152139955,
+                    0.8930108536282073,
+                    0.9063481240738713
+                  ],
+                  "audio_r1": [
+                    0.4900173611111111,
+                    0.41300316837298867,
+                    0.5680689862333008
+                  ],
+                  "audio_cosine": [
+                    0.6518107687847482,
+                    0.6338012338182004,
+                    0.6706065917665607
+                  ],
+                  "risk": [
+                    6.4323669198072615,
+                    5.795034995298892,
+                    7.103177603312901
+                  ],
+                  "verbs_bce": [
+                    0.08322317690342768,
+                    0.07802984010829281,
+                    0.08848063692260458
+                  ],
+                  "verbs_brier": [
+                    0.026056209578301705,
+                    0.02433573132676359,
+                    0.027771306756404514
+                  ],
+                  "sounds_bce": [
+                    0.31883873229121995,
+                    0.2997742967342935,
+                    0.3383516840989258
+                  ],
+                  "sounds_brier": [
+                    0.09292990667745471,
+                    0.08792951683063817,
+                    0.09807502117222
+                  ]
+                },
+                "typed": {
+                  "video_r1": [
+                    0.7514467583322484,
+                    0.6709510700447987,
+                    0.8235380240587609
+                  ],
+                  "video_cosine": [
+                    0.9153895767198669,
+                    0.9102796009549132,
+                    0.9205863061878397
+                  ],
+                  "audio_r1": [
+                    0.5417751736111112,
+                    0.4623952487244898,
+                    0.6181926736531477
+                  ],
+                  "audio_cosine": [
+                    0.6865722607407305,
+                    0.6700166089944513,
+                    0.7030598511165859
+                  ],
+                  "risk": [
+                    6.049470410785741,
+                    5.4048297796923395,
+                    6.736126713595028
+                  ],
+                  "verbs_bce": [
+                    0.07909831457396245,
+                    0.07404340134807384,
+                    0.08418700887275929
+                  ],
+                  "verbs_brier": [
+                    0.024523836921111472,
+                    0.02289384623866576,
+                    0.026147981024392936
+                  ],
+                  "sounds_bce": [
+                    0.3086222721160286,
+                    0.28956444537346926,
+                    0.328890539728257
+                  ],
+                  "sounds_brier": [
+                    0.0889394932698148,
+                    0.0839768700876442,
+                    0.09400035764138888
+                  ]
+                },
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.7504340279847383,
+                    0.669035674408888,
+                    0.8246309613023778
+                  ],
+                  "video_cosine": [
+                    0.908426387856404,
+                    0.8984006824986486,
+                    0.9163833879734129
+                  ],
+                  "audio_r1": [
+                    0.5657552083333334,
+                    0.4844284539473684,
+                    0.6451757777174896
+                  ],
+                  "audio_cosine": [
+                    0.67232204211339,
+                    0.6540724450836928,
+                    0.6903715163583963
+                  ],
+                  "risk": [
+                    5.8249778596477375,
+                    5.162486098811008,
+                    6.516263505486859
+                  ],
+                  "verbs_bce": [
+                    0.08425892575178295,
+                    0.07925064888836139,
+                    0.08936082818970824
+                  ],
+                  "verbs_brier": [
+                    0.026302114474270236,
+                    0.024666981040379315,
+                    0.027944585222368996
+                  ],
+                  "sounds_bce": [
+                    0.316971206274401,
+                    0.2971046995890668,
+                    0.3377433111013774
+                  ],
+                  "sounds_brier": [
+                    0.0916442812109987,
+                    0.08654786901297676,
+                    0.0967801014662456
+                  ]
+                }
+              },
+              "gain_over_identity": {
+                "typed": {
+                  "video_r1": [
+                    0.004774305646100806,
+                    -0.022273680790887724,
+                    0.03056636214407309
+                  ],
+                  "video_cosine": [
+                    0.015720161505871348,
+                    0.011608013345510173,
+                    0.019884096583530717
+                  ],
+                  "audio_r1": [
+                    0.0517578125,
+                    0.02302589333994232,
+                    0.08155608084839153
+                  ],
+                  "audio_cosine": [
+                    0.03476149195598231,
+                    0.024257225854026135,
+                    0.04552467335526042
+                  ],
+                  "risk": [
+                    0.3828965090215206,
+                    0.15888300082712153,
+                    0.5947880777433683
+                  ],
+                  "verbs_bce": [
+                    0.004124862329465234,
+                    0.0022983553349198837,
+                    0.005921127092477394
+                  ],
+                  "verbs_brier": [
+                    0.0015323726571902323,
+                    0.0008896229088467932,
+                    0.0021713743554813017
+                  ],
+                  "sounds_bce": [
+                    0.010216460175191363,
+                    0.004131585365276325,
+                    0.01635644123687565
+                  ],
+                  "sounds_brier": [
+                    0.0039904134076399105,
+                    0.002318022759880268,
+                    0.005797066020653772
+                  ]
+                },
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.0037615752985907924,
+                    -0.02500069824123346,
+                    0.0310388448471138
+                  ],
+                  "video_cosine": [
+                    0.008756972642408477,
+                    -0.0005666321490896571,
+                    0.01568725735401614
+                  ],
+                  "audio_r1": [
+                    0.07573784722222222,
+                    0.042700425308901835,
+                    0.11065969249429224
+                  ],
+                  "audio_cosine": [
+                    0.02051127332864174,
+                    0.008982552921288864,
+                    0.032070783920586945
+                  ],
+                  "risk": [
+                    0.6073890601595243,
+                    0.3817002135785173,
+                    0.8508738816382032
+                  ],
+                  "verbs_bce": [
+                    -0.0010357488483552718,
+                    -0.0034581526547451755,
+                    0.0012746874164643888
+                  ],
+                  "verbs_brier": [
+                    -0.00024590489596852823,
+                    -0.0010617285981816544,
+                    0.00056447890968209
+                  ],
+                  "sounds_bce": [
+                    0.0018675260168189804,
+                    -0.005055877087653494,
+                    0.008489735795146955
+                  ],
+                  "sounds_brier": [
+                    0.0012856254664560158,
+                    -0.0006809741977470532,
+                    0.003396867998479779
+                  ]
+                }
+              },
+              "typed_minus_control": {
+                "noise_neighbor_conflict_delete": {
+                  "video_r1": [
+                    0.0010127303475100133,
+                    -0.01746002603528047,
+                    0.018940681228345045
+                  ],
+                  "video_cosine": [
+                    0.006963188863462872,
+                    0.002643538253003953,
+                    0.014471668725429057
+                  ],
+                  "audio_r1": [
+                    -0.023980034722222224,
+                    -0.04152877385929548,
+                    -0.007840096388249345
+                  ],
+                  "audio_cosine": [
+                    0.014250218627340574,
+                    0.009420168478083746,
+                    0.019887618771553085
+                  ],
+                  "risk": [
+                    -0.22449255113800368,
+                    -0.42341652804449814,
+                    -0.056918569693168546
+                  ],
+                  "verbs_bce": [
+                    0.0051606111778205056,
+                    0.003369130218020167,
+                    0.00702840951466831
+                  ],
+                  "verbs_brier": [
+                    0.0017782775531587605,
+                    0.0011784929047405478,
+                    0.002400534320670246
+                  ],
+                  "sounds_bce": [
+                    0.008348934158372382,
+                    0.004584151188747168,
+                    0.011919495885246273
+                  ],
+                  "sounds_brier": [
+                    0.002704787941183895,
+                    0.001374463710705178,
+                    0.0039665546169411455
+                  ]
+                }
+              },
+              "auxiliary_label_rates": {
+                "verbs_top1_hit_rate": {
+                  "eligible_horizons": 536.0,
+                  "absolute": {
+                    "identity": [
+                      0.2889458955223881,
+                      0.23327112455538873,
+                      0.3434247178457809
+                    ],
+                    "typed": [
+                      0.2791511194029851,
+                      0.22192511299609932,
+                      0.3349820143884892
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.28404850746268656,
+                      0.23022500098771287,
+                      0.3355266159239339
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      -0.009794776119402993,
+                      -0.032081908388328036,
+                      0.011643233743409422
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      -0.004897388059701524,
+                      -0.03069914943973097,
+                      0.01983071768278388
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.0048973880597014685,
+                      -0.02342452353066433,
+                      0.01206048180315663
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "verbs_last_top1_hit_rate": {
+                  "eligible_horizons": 213.0,
+                  "absolute": {
+                    "identity": [
+                      0.3562206572769953,
+                      0.290440719198127,
+                      0.42317073170731706
+                    ],
+                    "typed": [
+                      0.3673708920187793,
+                      0.2937473060344828,
+                      0.4400453931572629
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.3550469483568075,
+                      0.2861097756410257,
+                      0.4241745345674026
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.011150234741784004,
+                      -0.019036102069153876,
+                      0.041312719714452065
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      -0.0011737089201878104,
+                      -0.03353691532045188,
+                      0.03125356735159818
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      0.012323943661971815,
+                      -0.010469131255467006,
+                      0.03502161679576875
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "sounds_top1_hit_rate": {
+                  "eligible_horizons": 929.0,
+                  "absolute": {
+                    "identity": [
+                      0.38293864370290637,
+                      0.2891923156531849,
+                      0.4767137611173117
+                    ],
+                    "typed": [
+                      0.41227125941872983,
+                      0.31846223757499875,
+                      0.5028978635627999
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.4255920344456405,
+                      0.3308127428184601,
+                      0.5180346619340448
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.029332615715823462,
+                      0.0002690993321527391,
+                      0.06284950095706865
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.04265339074273411,
+                      0.013726969036171127,
+                      0.07380209408324737
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.013320775026910647,
+                      -0.0339880813685894,
+                      0.005925523455641025
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                },
+                "sounds_last_top1_hit_rate": {
+                  "eligible_horizons": 264.0,
+                  "absolute": {
+                    "identity": [
+                      0.3678977272727273,
+                      0.28125,
+                      0.4552624148713913
+                    ],
+                    "typed": [
+                      0.40625,
+                      0.3221306385629258,
+                      0.48846171586715864
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.4119318181818182,
+                      0.3254714797344514,
+                      0.49807041213291214
+                    ]
+                  },
+                  "gain_over_identity": {
+                    "typed": [
+                      0.03835227272727271,
+                      0.002570467053398864,
+                      0.07716093223905725
+                    ],
+                    "noise_neighbor_conflict_delete": [
+                      0.044034090909090884,
+                      0.0060397776375533336,
+                      0.08244680851063829
+                    ]
+                  },
+                  "typed_minus_control": {
+                    "noise_neighbor_conflict_delete": [
+                      -0.005681818181818177,
+                      -0.03314393939393934,
+                      0.021966527196652656
+                    ]
+                  },
+                  "definition": "MC-expected top-scored-class hit among horizons with a positive multilabel target; aggregate hit sum / eligible sum"
+                }
+              },
+              "ci_definition": "95% percentile CI; resample videos with replacement and keep all their windows",
+              "difference_direction": "risk/BCE/Brier: control minus typed; retrieval/cosine/label-rate: typed minus control; positive favors WorldTriage",
+              "bootstrap_replicates": 10000,
+              "n_videos": 67,
+              "n_windows": 288,
+              "routing": {
+                "selected_fraction": 0.10490935017315135,
+                "noise_fraction": 0.007842737828478306,
+                "conflict_fraction": 0.09706661234467305,
+                "valid_event_count": 9818,
+                "selected_event_count": 1030,
+                "identical_masks_for_all_operators": true
+              }
+            }
+          },
+          "frozen_policy": {
+            "noise_threshold": 0.7,
+            "conflict_threshold": 0.9,
+            "noise_blend": 0.25,
+            "conflict_blend": 0.75,
+            "identity": false,
+            "source": "$WORLDTRIAGE_DATA/auto/aligned_calibration_dev_s2.json",
+            "criterion": "max target-family mean over typed candidates plus identity, subject to every family CI lower bound >= -max_worst_drop",
+            "max_worst_drop": 0.02,
+            "dev_macro_gain": 0.5968880479017065,
+            "dev_worst_lower_bound": -0.016436878930503215,
+            "families": [
+              "conflict",
+              "delay",
+              "noise",
+              "stale"
+            ],
+            "target_families": [
+              "noise",
+              "conflict"
+            ],
+            "dev_estimates": [
+              [
+                1.1639825233982668,
+                0.8481979728558386,
+                1.5319995748572757
+              ],
+              [
+                -0.0035040293716722066,
+                -0.011996134632270743,
+                0.0013538067963055382
+              ],
+              [
+                0.029793572405146226,
+                -0.016436878930503215,
+                0.07000165660508963
+              ],
+              [
+                -0.003231071556607882,
+                -0.010598245725918892,
+                0.0012799957803337105
+              ]
+            ]
+          },
+          "clean_change_diagnostics": {
+            "not_computed": "No matching development result supplied."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,681 @@
+{
+ "partition": "dev",
+ "severity": 3,
+ "n_partition_videos": 69,
+ "families": {
+  "delay": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    0.0003696220616499583,
+    -0.0002725655341244718,
+    0.0013570349723605413
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.0003696220616499583,
+    -0.0002725655341244718,
+    0.0013570349723605413
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.0003696220616499583,
+    -0.0002725655341244718,
+    0.0013570349723605413
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.0003696220616499583,
+    -0.0002725655341244718,
+    0.0013570349723605413
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    -9.366249044736226e-05,
+    -0.00042478980530072944,
+    0.00018130792358582944
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    -9.366249044736226e-05,
+    -0.00042478980530072944,
+    0.00018130792358582944
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    -9.366249044736226e-05,
+    -0.00042478980530072944,
+    0.00018130792358582944
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    -9.366249044736226e-05,
+    -0.00042478980530072944,
+    0.00018130792358582944
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    6.227981713083055e-05,
+    -9.197451841213396e-05,
+    0.00024513254512285084
+   ]
+  },
+  "stale": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0006419693430264791,
+    -0.0015004549554762864,
+    8.535071921786972e-06
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0006419693430264791,
+    -0.0015004549554762864,
+    8.535071921786972e-06
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0006419693430264791,
+    -0.0015004549554762864,
+    8.535071921786972e-06
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0006419693430264791,
+    -0.0015004549554762864,
+    8.535071921786972e-06
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0003417378498448266,
+    -0.0010879448467388077,
+    0.00017300834705074867
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0003417378498448266,
+    -0.0010879448467388077,
+    0.00017300834705074867
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0003417378498448266,
+    -0.0010879448467388077,
+    0.00017300834705074867
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    -0.0003417378498448266,
+    -0.0010879448467388077,
+    0.00017300834705074867
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00025681406259536743,
+    -0.0010243667410565662,
+    0.00022682746251424148
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00025681406259536743,
+    -0.0010243667410565662,
+    0.00022682746251424148
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00025681406259536743,
+    -0.0010243667410565662,
+    0.00022682746251424148
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00025681406259536743,
+    -0.0010243667410565662,
+    0.00022682746251424148
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00022511515352461074,
+    -0.0009344131937956551,
+    0.00018429700863159925
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00022511515352461074,
+    -0.0009344131937956551,
+    0.00018429700863159925
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00022511515352461074,
+    -0.0009344131937956551,
+    0.00018429700863159925
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    -0.00022511515352461074,
+    -0.0009344131937956551,
+    0.00018429700863159925
+   ]
+  },
+  "noise": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    0.07895885821845797,
+    0.051046538698249176,
+    0.11046909159761928
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.07492576394644049,
+    0.0471583943731255,
+    0.1051334044961313
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.07492576394644049,
+    0.0471583943731255,
+    0.1051334044961313
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.07492576394644049,
+    0.0471583943731255,
+    0.1051334044961313
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    0.05670412484970358,
+    0.034353957444581425,
+    0.0813522369616959
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.055840008374717504,
+    0.0338032308093545,
+    0.07978813170697795
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.055840008374717504,
+    0.0338032308093545,
+    0.07978813170697795
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.055840008374717504,
+    0.0338032308093545,
+    0.07978813170697795
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    0.04433468708561526,
+    0.025093940687137883,
+    0.06550514509775458
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.04218518485625585,
+    0.0236795778475735,
+    0.061870025399499325
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.04218518485625585,
+    0.0236795778475735,
+    0.061870025399499325
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.04218518485625585,
+    0.0236795778475735,
+    0.061870025399499325
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    0.03321053087711334,
+    0.014544614426155405,
+    0.05351360211469812
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.030985774472355843,
+    0.013048579496221088,
+    0.05025808451627302
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.030985774472355843,
+    0.013048579496221088,
+    0.05025808451627302
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.030985774472355843,
+    0.013048579496221088,
+    0.05025808451627302
+   ]
+  },
+  "conflict": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    1.027565638638205,
+    0.6814246187718705,
+    1.4228986660131446
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.902806869811482,
+    0.584585341833988,
+    1.2582501904635162
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.6694028456177976,
+    0.4264961159922317,
+    0.9374946998435337
+   ],
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.40513593206803006,
+    0.22408292731530838,
+    0.6124156686889364
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    1.028366735825936,
+    0.6818553231857919,
+    1.4229152601661212
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.9036079669992129,
+    0.5861136261769095,
+    1.2590659380586524
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.6702039428055286,
+    0.42655891481222025,
+    0.9389977170908659
+   ],
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.40593702925576103,
+    0.22408733584815732,
+    0.6140399675632119
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    1.0282720546755526,
+    0.6818173716599877,
+    1.42208278903536
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.9034852733214697,
+    0.5858317652511962,
+    1.258778910114054
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.670108001679182,
+    0.4263023646614242,
+    0.9388701020270063
+   ],
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.4057292333907551,
+    0.22397155788831138,
+    0.6143395974763245
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": [
+    1.0284019961125321,
+    0.6818173716599877,
+    1.42208278903536
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": [
+    0.9036152147584491,
+    0.5860799799144876,
+    1.2587821928450937
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": [
+    0.6702379431161616,
+    0.4263023646614242,
+    0.939096836903639
+   ],
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": [
+    0.4059280612402492,
+    0.22397644376038087,
+    0.6147508984787836
+   ]
+  }
+ },
+ "repair_fraction": {
+  "delay": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.007565953210552514,
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0027874564459930314,
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.0011946241911398707,
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.0011946241911398707,
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.007167745146839224,
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0023892483822797413,
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.0007964161274265803,
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.0007964161274265803,
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.006669985067197611,
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0018914883026381285,
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.00029865604778496767,
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.00029865604778496767,
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.006669985067197611,
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0018914883026381285,
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.00029865604778496767,
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.00029865604778496767
+  },
+  "stale": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.002265786622007684,
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.002265786622007684,
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.002265786622007684,
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.002265786622007684,
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.0013791744655698946,
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0013791744655698946,
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.0013791744655698946,
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.0013791744655698946,
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.0005910747709585262,
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0005910747709585262,
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.0005910747709585262,
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.0005910747709585262,
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.0002955373854792631,
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.0002955373854792631,
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.0002955373854792631,
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.0002955373854792631
+  },
+  "noise": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.21978130233474535,
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.21564377893803566,
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.21564377893803566,
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.21564377893803566,
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.1530883656782583,
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.14757166781597872,
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.14757166781597872,
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.14757166781597872,
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.09309427642596789,
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.08688799133090336,
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.08688799133090336,
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.08688799133090336,
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.06560929957639641,
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.05920598955767905,
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.05920598955767905,
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.05920598955767905
+  },
+  "conflict": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.14609398088858241,
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.12048074081371293,
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.08826716579647326,
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.0547729287754901,
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.14550290611762387,
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.1198896660427544,
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.08767609102551473,
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.05418185400453157,
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.14451778149935968,
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.1189045414244902,
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.08669096640725052,
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.053196729386267363,
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": 0.14441926903753324,
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": 0.11880602896266378,
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": 0.0865924539454241,
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": 0.053098216924440944
+  }
+ },
+ "predictive_metrics": {
+  "delay": {},
+  "stale": {},
+  "noise": {},
+  "conflict": {}
+ },
+ "routing_metrics": {
+  "delay": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.4473684210526316,
+    "recall": 0.01088348271446863
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.07142857142857142,
+    "recall": 0.0006402048655569782
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.16666666666666666,
+    "recall": 0.0006402048655569782
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.16666666666666666,
+    "recall": 0.0006402048655569782
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.4444444444444444,
+    "recall": 0.010243277848911651
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.47761194029850745,
+    "recall": 0.010243277848911651
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.47761194029850745,
+    "recall": 0.010243277848911651
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "stale": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.17391304347826086,
+    "recall": 0.0014798372179060304
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.17391304347826086,
+    "recall": 0.0014798372179060304
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.17391304347826086,
+    "recall": 0.0014798372179060304
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.17391304347826086,
+    "recall": 0.0014798372179060304
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.07142857142857142,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.07142857142857142,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.07142857142857142,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.07142857142857142,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.16666666666666666,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.16666666666666666,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.16666666666666666,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.16666666666666666,
+    "recall": 0.0003699593044765076
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.0,
+    "recall": 0.0
+   }
+  },
+  "noise": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9937247870909905,
+    "recall": 0.6855287569573284
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9936043855641845,
+    "recall": 0.6725417439703154
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9936043855641845,
+    "recall": 0.6725417439703154
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9936043855641845,
+    "recall": 0.6725417439703154
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9961389961389961,
+    "recall": 0.47866419294990725
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9959946595460614,
+    "recall": 0.4613481756338899
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9959946595460614,
+    "recall": 0.4613481756338899
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9959946595460614,
+    "recall": 0.4613481756338899
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9968253968253968,
+    "recall": 0.2912801484230056
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9965986394557823,
+    "recall": 0.2717996289424861
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9965986394557823,
+    "recall": 0.2717996289424861
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9965986394557823,
+    "recall": 0.2717996289424861
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.996996996996997,
+    "recall": 0.20531849103277675
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9966722129783694,
+    "recall": 0.18521954236239951
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9966722129783694,
+    "recall": 0.18521954236239951
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9966722129783694,
+    "recall": 0.18521954236239951
+   }
+  },
+  "conflict": {
+   "typed_noise_threshold_0.7_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9554956169925826,
+    "recall": 0.5909090909090909
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9591169255928046,
+    "recall": 0.4891576313594662
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9475446428571429,
+    "recall": 0.3540450375312761
+   },
+   "typed_noise_threshold_0.7_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9514388489208633,
+    "recall": 0.22060050041701418
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9587000677048071,
+    "recall": 0.5904920767306089
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9630238290879212,
+    "recall": 0.48874061718098416
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.952808988764045,
+    "recall": 0.353628023352794
+   },
+   "typed_noise_threshold_0.8_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.96,
+    "recall": 0.22018348623853212
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9652351738241309,
+    "recall": 0.5904920767306089
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9710024855012428,
+    "recall": 0.48874061718098416
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9636363636363636,
+    "recall": 0.353628023352794
+   },
+   "typed_noise_threshold_0.9_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9777777777777777,
+    "recall": 0.22018348623853212
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.9_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.965893587994543,
+    "recall": 0.5904920767306089
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.95_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9718076285240465,
+    "recall": 0.48874061718098416
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.975_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9647326507394767,
+    "recall": 0.353628023352794
+   },
+   "typed_noise_threshold_0.95_conflict_threshold_0.99_noise_blend_0.25_conflict_blend_0.75": {
+    "precision": 0.9795918367346939,
+    "recall": 0.22018348623853212
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.13.0
+numpy==2.4.4
+pandas==3.0.3
+pyarrow==25.0.0
+omegaconf==2.3.1
+scipy==1.17.1
+huggingface_hub==1.23.0
+pytest==9.1.1
+# feature caching (scripts/cache_*.py)
+transformers==5.13.0
+imageio-ffmpeg==0.6.0
+soundfile==0.14.0
+# figures (the paper figures use matplotlib 3.10.9 with a LaTeX installation)
+matplotlib==3.10.9

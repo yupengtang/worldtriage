@@ -1,0 +1,56 @@
+run:
+  name: world_epic_clean_only
+  seed: 0
+  out_root: runs
+  log_every: 1000
+  eval_every: 6000
+data:
+  source: epic
+  cache: ${oc.env:WORLDTRIAGE_DATA,data}/cache/epic
+  window_s: 16.0
+  keep_every: 1
+  corruption: none
+  max_videos: 0
+model:
+  arch: event
+  sync_mode: token
+  D: 512
+  H: 1024
+  Z: 128
+  time_mode: both
+  dynamics: rssm
+  fusion: utility
+  stochastic: true
+  K: 1
+  gate: false
+  free_bits: 1.0
+  kl_balance: 0.8
+  horizons:
+  - 1
+  - 2
+  - 4
+  - 8
+  residual_weight: 0.1
+  nowcast: true
+loss:
+  dyn: 0.1
+  subset: 0.0
+  utility: 0.1
+  utility_estimator: loo
+  utility_nowcast: 0.0
+  utility_every: 4
+  utility_warmup: 3000
+  budget: 0.0
+  quality: 0.0
+  intervention: 1.0
+  imagine: 0.0
+  nowcast: 0.5
+  nowcast_every: 2
+  budget_target: 0.5
+train:
+  bs: 96
+  lr: 0.0003
+  steps: 12000
+  bf16: true
+  workers: 8
+  ema_tau: 0.995

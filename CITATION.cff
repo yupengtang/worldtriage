@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "WorldTriage: Typed Evidence Repair for Multimodal World Models"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Yupeng
+    affiliation: Georgia Institute of Technology
+repository-code: "https://github.com/yupengtang/worldtriage"
+url: "https://yupengtang.github.io/worldtriage"
+license: MIT
+version: 1.0.0
+preferred-citation:
+  type: conference-paper
+  title: "WorldTriage: Typed Evidence Repair for Multimodal World Models"
+  authors:
+    - family-names: Tang
+      given-names: Yupeng
+      affiliation: Georgia Institute of Technology
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  conference:
+    name: "The 41st AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

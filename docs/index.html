@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorldTriage: Typed Evidence Repair for Multimodal World Models</title>
+<meta name="description" content="WorldTriage is an inference-time typed repair layer for frozen multimodal world models. AAAI 2027.">
+<meta property="og:title" content="WorldTriage: Typed Evidence Repair for Multimodal World Models">
+<meta property="og:description" content="Inference-time typed repair of corrupted evidence for frozen multimodal world models. AAAI 2027.">
+<meta property="og:image" content="static/overview.svg">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="venue">AAAI 2027</p>
+  <h1>WorldTriage: Typed Evidence Repair for Multimodal World Models</h1>
+  <p class="authors"><a href="https://github.com/yupengtang">Yupeng Tang</a></p>
+  <p class="affil">Georgia Institute of Technology</p>
+  <nav class="links">
+    <a class="btn" href="static/worldtriage_extended.pdf">Paper with appendix</a>
+    <a class="btn" href="https://github.com/yupengtang/worldtriage">Code</a>
+    <a class="btn" href="https://huggingface.co/yupengtang/worldtriage">Checkpoints</a>
+    <a class="btn" href="https://huggingface.co/datasets/yupengtang/worldtriage-features">Features</a>
+    <a class="btn" href="#bibtex">BibTeX</a>
+  </nav>
+</header>
+
+<main>
+<section>
+  <figure class="wide">
+    <img src="static/overview.svg" alt="WorldTriage overview: routers read the frozen world model's belief, send each corrupted event to a matched estimator or to the identity path, and the repaired history is re-filtered before imagination.">
+    <figcaption>WorldTriage repairs evidence before world-model belief replay. The frozen model exposes its predictive belief and innovation at each update. Local noise is routed to neighbor shrinkage; a window-level semantic conflict is routed as a contiguous modality suffix to a last-trusted estimator. The corrected stream is re-filtered and rolled forward. Empty routes, including low-confidence decisions, and missing anchors take the dashed exact-identity path.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Abstract</h2>
+  <p>A corrupted multimodal observation can distort a world model's belief and its predicted future. Noise, semantic conflict, delay, and staleness require different responses, and some repairs are unsupported by available evidence. We introduce WorldTriage, a belief-conditioned inference-time repair layer for frozen multimodal world models whose declared scope is local embedding noise and anchored suffix conflict. WorldTriage separates whether to intervene from how to repair. An event head uses the predictive prior and innovation to route local noise to temporal shrinkage; a set-level head localizes a conflicting suffix and routes it to a last-trusted estimator. Corrected evidence is re-filtered before rollout; low-confidence decisions and invalid anchors follow an exact identity path. Under a strictly causal feature protocol and across three independently trained EPIC-KITCHENS-100 models, WorldTriage reduces semantic-conflict rollout risk by 1.095 nats and improves future video/audio R@1 by 4.36/12.23 percentage points, with every per-model video-bootstrap interval above zero. The gains transfer to AVE, posterior-mean belief propagation, Transformer-encoder world models, off-grid suffix boundaries, and simultaneous noise and conflict, and they carry over to action anticipation. Swapping the type-specific estimators turns the conflict and joint gains negative, confirming that failure-to-repair matching is essential. WorldTriage thus repairs supported corruptions at test time while leaving unsupported cases unchanged.</p>
+</section>
+
+<section>
+  <h2>Results</h2>
+  <p>Held-out EPIC-KITCHENS-100 results under the strictly causal protocol: mean over three independently trained world models, 288 windows from 67 test videos per family. Risk gain is corrupted-stream risk minus repaired-stream risk in nats, and R@1 gains are in percentage points. Every row uses the same corrupted batches and the same frozen routing masks and changes only the payload operator.</p>
+  <div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Operator on WorldTriage's routes</th><th>Clean</th><th>Delay</th><th>Stale</th><th>Noise</th><th>Conflict</th><th>Joint</th><th>Video R@1</th><th>Audio R@1</th></tr>
+    </thead>
+    <tbody>
+      <tr class="ours"><td>WorldTriage</td><td>&minus;0.008</td><td>0.000</td><td>&minus;0.016</td><td>0.018</td><td>1.095</td><td>0.912</td><td>4.36</td><td>12.23</td></tr>
+      <tr><td>Conflict branch only</td><td>&minus;0.008</td><td>0.000</td><td>&minus;0.016</td><td>&minus;0.013</td><td>1.094</td><td>0.861</td><td>4.35</td><td>12.23</td></tr>
+      <tr><td>Shrink noise, delete conflict</td><td>&minus;0.009</td><td>&minus;0.010</td><td>&minus;0.023</td><td>&minus;0.035</td><td>1.177</td><td>0.896</td><td>4.40</td><td>13.94</td></tr>
+      <tr><td>Delete every routed event</td><td>&minus;0.011</td><td>&minus;0.011</td><td>&minus;0.025</td><td>&minus;0.660</td><td>1.177</td><td>0.052</td><td>4.52</td><td>13.86</td></tr>
+      <tr><td>Soft payload gate</td><td>0.000</td><td>0.000</td><td>0.000</td><td>&minus;0.076</td><td>0.181</td><td>&minus;0.030</td><td>1.19</td><td>0.98</td></tr>
+      <tr><td>Swapped estimators</td><td>0.000</td><td>0.000</td><td>0.001</td><td>0.014</td><td>&minus;0.117</td><td>&minus;0.109</td><td>&minus;0.02</td><td>&minus;1.49</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Model-mean risk gain with paired 95% video-cluster intervals beyond the main EPIC setting.</p>
+  <div class="table-wrap">
+  <table class="narrow">
+    <thead><tr><th>Setting</th><th>Risk gain (nats)</th></tr></thead>
+    <tbody>
+      <tr><td>AVE, conflict</td><td>0.215 [0.135, 0.308]</td></tr>
+      <tr><td>AVE, joint noise and conflict</td><td>0.319 [0.222, 0.428]</td></tr>
+      <tr><td>Off-grid suffix fraction 0.375</td><td>0.313 [0.171, 0.446]</td></tr>
+      <tr><td>Off-grid suffix fraction 0.625</td><td>0.803 [0.587, 1.036]</td></tr>
+      <tr><td>Ordered segment from a real donor video, EPIC</td><td>0.776 [0.594, 0.971]</td></tr>
+      <tr><td>Ordered segment from a real donor video, AVE</td><td>0.466 [0.356, 0.582]</td></tr>
+      <tr><td>Receiver world models with Transformer encoders</td><td>1.276 [1.069, 1.483]</td></tr>
+      <tr><td>Posterior-mean world models, conflict</td><td>0.970 [0.785, 1.159]</td></tr>
+      <tr><td>Posterior-mean world models, joint</td><td>0.829 [0.644, 1.014]</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <figure class="wide">
+    <img src="static/evidence.svg" alt="(a) Conflict risk gains with 95% intervals across settings; (b) router and operator controls.">
+    <figcaption>(a) Model-mean conflict risk gain with paired 95% video-cluster intervals across corpora, suffix boundaries between the router's bins, an ordered foreign segment from a real donor video, posterior-mean world models and receiver world models with Transformer observation encoders. (b) Frozen seed-0 router and operator controls on identical corrupted batches: temporal context and predictive-belief features both contribute, and the type-to-operator assignment is required.</figcaption>
+  </figure>
+  <figure class="wide">
+    <img src="static/calibration.svg" alt="Grid of development gains over noise and conflict routing thresholds and blend strengths, with infeasible candidates hatched and the selected policy starred.">
+    <figcaption>Development-only policy selection. Each cell is the mean development gain on the two repaired families. Hatching marks a candidate whose 95% lower bound falls below &minus;0.02 nats on at least one of the four families; the star is the selected feasible policy. No quantity in this figure uses the test partition.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Quick start</h2>
+<pre><code>git clone https://github.com/yupengtang/worldtriage
+cd worldtriage &amp;&amp; pip install -e .
+python -c "from worldtriage.hub import load_pretrained; print(load_pretrained('epic', seed=0)[3])"</code></pre>
+  <p>The code repository has data preparation from the official EPIC-KITCHENS-100 and AVE releases, the strictly causal feature protocol, training, and one command for every table and figure.</p>
+</section>
+
+<section id="bibtex">
+  <h2>BibTeX</h2>
+  <div class="bib">
+<button type="button" class="copy" onclick="navigator.clipboard.writeText(document.getElementById('bibtext').textContent);this.textContent='Copied'">Copy</button>
+<pre><code id="bibtext">@inproceedings{tang2027worldtriage,
+  title     = {WorldTriage: Typed Evidence Repair for Multimodal World Models},
+  author    = {Tang, Yupeng},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}</code></pre>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Code: <a href="https://github.com/yupengtang/worldtriage/blob/main/LICENSE">MIT License</a>. Checkpoints and EPIC features: <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+  <p>Page layout adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies project page template</a>, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. This page uses no cookies, analytics or external fonts.</p>
+</footer>
+</body>
+</html>
