@@ -8,27 +8,26 @@
 <meta property="og:title" content="WorldTriage: Typed Evidence Repair for Multimodal World Models">
 <meta property="og:description" content="Inference-time typed repair of corrupted evidence for frozen multimodal world models. AAAI 2027.">
 <meta property="og:image" content="static/overview.svg">
-<link rel="stylesheet" href="static/style.css">
+<link rel="stylesheet" href="static/style.css?v=20261214b">
 </head>
 <body>
 <header class="hero">
   <p class="venue">AAAI 2027</p>
   <h1>WorldTriage: Typed Evidence Repair for Multimodal World Models</h1>
-  <p class="authors"><a href="https://github.com/yupengtang">Yupeng Tang</a></p>
+  <p class="authors"><a href="https://yupengtang.github.io/">Yupeng Tang</a></p>
   <p class="affil">Georgia Institute of Technology</p>
   <nav class="links">
-    <a class="btn" href="static/worldtriage_extended.pdf">Paper with appendix</a>
-    <a class="btn" href="https://github.com/yupengtang/worldtriage">Code</a>
-    <a class="btn" href="https://huggingface.co/yupengtang/worldtriage">Checkpoints</a>
-    <a class="btn" href="https://huggingface.co/datasets/yupengtang/worldtriage-features">Features</a>
-    <a class="btn" href="#bibtex">BibTeX</a>
+    <a class="btn" href="https://arxiv.org/abs/2612.18338"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg>Paper</a>
+    <a class="btn" href="https://github.com/yupengtang/worldtriage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4M14 4l-4 16"/></svg>Code</a>
+    <a class="btn" href="https://huggingface.co/yupengtang/worldtriage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Checkpoints</a>
+    <a class="btn" href="https://huggingface.co/datasets/yupengtang/worldtriage-features"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 4 16 4 16 0V5M4 12v7c0 4 16 4 16 0v-7"/></svg>Features</a>
   </nav>
 </header>
 
 <main>
 <section>
   <figure class="wide">
-    <img src="static/overview.svg" alt="WorldTriage overview: routers read the frozen world model's belief, send each corrupted event to a matched estimator or to the identity path, and the repaired history is re-filtered before imagination.">
+    <object class="figure-vector" data="static/overview.svg?v=20261214" type="image/svg+xml" role="img" aria-label="WorldTriage overview: routers read the frozen world model's belief, send each corrupted event to a matched estimator or to the identity path, and the repaired history is re-filtered before imagination."></object>
     <figcaption>WorldTriage repairs evidence before world-model belief replay. The frozen model exposes its predictive belief and innovation at each update. Local noise is routed to neighbor shrinkage; a window-level semantic conflict is routed as a contiguous modality suffix to a last-trusted estimator. The corrected stream is re-filtered and rolled forward. Empty routes, including low-confidence decisions, and missing anchors take the dashed exact-identity path.</figcaption>
   </figure>
 </section>
@@ -76,11 +75,11 @@
   </div>
 
   <figure class="wide">
-    <img src="static/evidence.svg" alt="(a) Conflict risk gains with 95% intervals across settings; (b) router and operator controls.">
+    <object class="figure-vector" style="aspect-ratio: 516.16 / 161.53" data="static/evidence.svg?v=20261214b" type="image/svg+xml" role="img" aria-label="(a) Conflict risk gains with 95% intervals across settings; (b) router and operator controls."></object>
     <figcaption>(a) Model-mean conflict risk gain with paired 95% video-cluster intervals across corpora, suffix boundaries between the router's bins, an ordered foreign segment from a real donor video, posterior-mean world models and receiver world models with Transformer observation encoders. (b) Frozen seed-0 router and operator controls on identical corrupted batches: temporal context and predictive-belief features both contribute, and the type-to-operator assignment is required.</figcaption>
   </figure>
   <figure class="wide">
-    <img src="static/calibration.svg" alt="Grid of development gains over noise and conflict routing thresholds and blend strengths, with infeasible candidates hatched and the selected policy starred.">
+    <object class="figure-vector" style="aspect-ratio: 500.61 / 162.87" data="static/calibration.svg?v=20261214b" type="image/svg+xml" role="img" aria-label="Grid of development gains over noise and conflict routing thresholds and blend strengths, with infeasible candidates hatched and the selected policy starred."></object>
     <figcaption>Development-only policy selection. Each cell is the mean development gain on the two repaired families. Hatching marks a candidate whose 95% lower bound falls below &minus;0.02 nats on at least one of the four families; the star is the selected feasible policy. No quantity in this figure uses the test partition.</figcaption>
   </figure>
 </section>

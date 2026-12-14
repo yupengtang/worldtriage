@@ -26,13 +26,14 @@ h1 { font-size: 2.1rem; line-height: 1.25; margin: 10px 0 14px; font-weight: 650
 .affil { margin: 2px 0 18px; color: var(--muted); }
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .btn {
-  display: inline-block;
-  padding: 7px 16px;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 18px;
   border-radius: 999px;
-  background: var(--ink);
+  background: #34363a;
   color: #fff;
-  font-size: 15px;
+  font-size: 15px; font-weight: 500;
 }
+.btn svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .btn:hover { background: #3a4048; text-decoration: none; }
 .btn.disabled { background: var(--line); color: var(--muted); cursor: default; }
 section { padding: 26px 0 6px; border-top: 1px solid var(--line); margin-top: 22px; }
@@ -41,6 +42,7 @@ h2 { font-size: 1.45rem; margin: 0 0 12px; font-weight: 650; text-align: center;
 p { text-align: justify; hyphens: auto; }
 figure { margin: 18px auto; }
 figure img { display: block; width: 100%; height: auto; }
+.figure-vector { display: block; width: 100%; aspect-ratio: 521.42 / 201.76; border: 0; }
 figure.mid { max-width: 620px; }
 figcaption { color: var(--muted); font-size: 15px; margin-top: 8px; text-align: left; }
 .table-wrap { overflow-x: auto; margin: 10px 0 18px; }

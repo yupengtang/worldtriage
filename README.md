@@ -15,14 +15,9 @@ AAAI 2027
 
 </div>
 
-**TL;DR.** A frozen multimodal world model can receive evidence that is present
-but corrupted. WorldTriage reads the model's own predictive state, routes local
-noise and a contiguous foreign suffix to different conservative estimators,
-replays the corrected history through the frozen belief update, and leaves the
-input unchanged whenever no repair is supported. On held-out EPIC-KITCHENS
-windows it lowers conflict rollout risk by 1.095 nats [0.908, 1.290] across
-three independently trained world models while keeping delay, staleness and
-clean streams within 0.016 nats.
+**TL;DR.** WorldTriage repairs corrupted evidence for frozen multimodal world
+models at inference time: each failure type gets its own estimator, and the
+input stays unchanged when no repair is supported.
 
 <p align="center">
   <img src="docs/static/overview.svg" width="92%" alt="WorldTriage overview: world-model pass, typed repair, replay and rollout">
